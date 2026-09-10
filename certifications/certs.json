@@ -1,5 +1,13 @@
 [
   {
+    "title": "Microsoft Certified: Agentic AI Business Solutions Architect",
+    "issuer": "Microsoft",
+    "date": "2026-09-10",
+    "tier": "major-cert",
+    "image": "https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-expert-badge.svg?branch=main",
+    "link": "https://learn.microsoft.com/api/credentials/share/en-us/panthakan/53865D94DB5B224A?sharingId=330F3C1D8EDC20CC"
+  },
+  {
     "title": "Github Copilot",
     "issuer": "Microsoft",
     "date": "2026-08-10",
