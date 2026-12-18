@@ -305,7 +305,7 @@
             🎖️ Minor Certifications <span class="count" id="count-minor">0</span>
         </button>
         <button class="filter-btn" onclick="filterTrophy('course')">
-            📚 Courses <span class="count" id="count-course">0</span>
+            📚 Course Completions <span class="count" id="count-course">0</span>
         </button>
         <button class="filter-btn" onclick="filterTrophy('training')">
             🎓 Training <span class="count" id="count-training">0</span>
@@ -367,7 +367,7 @@
             const tierLabel = {
                 'major-cert': 'MAJOR CERTIFICATION',
                 'minor-cert': 'MINOR CERTIFICATION',
-                'course': 'COURSE',
+                'course': 'COURSE COMPLETION',
                 'training': 'TRAINING',
                 'skill': 'SKILL BADGE'
             }[cert.tier] || cert.tier.toUpperCase();
@@ -557,7 +557,7 @@
                         }
                         if (course > 0) {
                             tooltipHTML += `<div class="chart-tooltip-item">
-                                <span class="label"><span class="dot" style="background: #9a6700;"></span>${course} Course${course !== 1 ? 's' : ''}</span>
+                                <span class="label"><span class="dot" style="background: #9a6700;"></span>${course} Course Completion${course !== 1 ? 's' : ''}</span>
                             </div>`;
                         }
                         if (training > 0) {
@@ -783,7 +783,7 @@
                     <span class="value" id="tooltip-minor">0</span>
                 </div>
                 <div class="chart-tooltip-item">
-                    <span class="label"><span class="dot" style="background: #9a6700;"></span>Courses:</span>
+                    <span class="label"><span class="dot" style="background: #9a6700;"></span>Course Completions:</span>
                     <span class="value" id="tooltip-course">0</span>
                 </div>
                 <div class="chart-tooltip-item">
@@ -799,7 +799,7 @@
                 <div class="legend-item" onclick="toggleChartLine('total')" id="legend-total"><div class="legend-line total"></div><span>Total</span></div>
                 <div class="legend-item" onclick="toggleChartLine('major-cert')" id="legend-major-cert"><div class="legend-line major-cert"></div><span>Major Certifications</span></div>
                 <div class="legend-item" onclick="toggleChartLine('minor-cert')" id="legend-minor-cert"><div class="legend-line minor-cert"></div><span>Minor Certifications</span></div>
-                <div class="legend-item" onclick="toggleChartLine('course')" id="legend-course"><div class="legend-line course"></div><span>Courses</span></div>
+                <div class="legend-item" onclick="toggleChartLine('course')" id="legend-course"><div class="legend-line course"></div><span>Course Completions</span></div>
                 <div class="legend-item" onclick="toggleChartLine('training')" id="legend-training"><div class="legend-line training"></div><span>Training</span></div>
                 <div class="legend-item" onclick="toggleChartLine('skill')" id="legend-skill"><div class="legend-line skill"></div><span>Skills & Labs</span></div>
             </div>
@@ -954,7 +954,7 @@
                     </div>
                     <div class="tier-item course" onclick="switchToTrophyWithFilter('course')">
                         <div class="count">${tierCounts.course}</div>
-                        <div class="name">Courses</div>
+                        <div class="name">Course Completions</div>
                     </div>
                     <div class="tier-item training" onclick="switchToTrophyWithFilter('training')">
                         <div class="count">${tierCounts.training}</div>

@@ -1,9 +1,17 @@
 [
   {
+    "title": "Claude Certified Architect - Foundations",
+    "issuer": "Anthropic",
+    "date": "2026-12-18",
+    "tier": "major-cert",
+    "image": "https://images.credly.com/size/340x340/images/f2040db3-3904-4240-8966-e87b1510bea0/blob",
+    "link": "https://www.credly.com/badges/246c0e79-a184-47f1-9cd1-dec0a76cfc78"
+  },
+  {
     "title": "Frontier Transformation Engineer",
     "issuer": "Microsoft",
     "date": "2026-10-22",
-    "tier": "minor-cert",
+    "tier": "major-cert",
     "image": "https://images.credly.com/size/340x340/images/19c5888d-225e-4a9e-9cbc-f92e32563768/blob",
     "link": "https://www.credly.com/badges/b121645c-56c6-491d-8abe-d010d5c9bd31"
   },
@@ -22,6 +30,22 @@
     "tier": "major-cert",
     "image": "https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-expert-badge.svg?branch=main",
     "link": "https://learn.microsoft.com/api/credentials/share/en-us/panthakan/53865D94DB5B224A?sharingId=330F3C1D8EDC20CC"
+  },
+  {
+    "title": "Claude 101",
+    "issuer": "Anthropic Education",
+    "date": "2026-08-14",
+    "tier": "course",
+    "image": "https://cc.sj-cdn.net/instructor/4hdejjwplbrm-anthropic/courses/22npsux5ldfq0/promo-image.1765477665.png",
+    "link": "https://verify.skilljar.com/c/d4ttqwprf2fa"
+  },
+  {
+    "title": "AI Fluency: Framework & Foundations",
+    "issuer": "Anthropic Education",
+    "date": "2026-08-13",
+    "tier": "course",
+    "image": "https://cc.sj-cdn.net/instructor/4hdejjwplbrm-anthropic/courses/17owe4fx9adox/promo-image.1753132690.svg",
+    "link": "https://verify.skilljar.com/c/kthjp4ebmytb"
   },
   {
     "title": "Github Copilot",
@@ -46,6 +70,38 @@
     "tier": "major-cert",
     "image": "https://images.credly.com/images/367cd1eb-d345-4af8-a732-1f4ffe5b2422/converted20251122-32-cxdlu9.png",
     "link": "https://learn.microsoft.com/api/credentials/share/en-us/panthakan/9CFA9E80EC6FFF52?sharingId=330F3C1D8EDC20CC"
+  },
+  {
+    "title": "Building with the Claude API",
+    "issuer": "Anthropic Education",
+    "date": "2026-05-10",
+    "tier": "course",
+    "image": "https://cc.sj-cdn.net/instructor/4hdejjwplbrm-anthropic/courses/ca6k4fml7abo/promo-image.1749602028.svg",
+    "link": "https://verify.skilljar.com/c/3ms2rieksygx"
+  },
+  {
+    "title": "Claude Code in Action",
+    "issuer": "Anthropic Education",
+    "date": "2026-05-10",
+    "tier": "course",
+    "image": "https://cc.sj-cdn.net/instructor/4hdejjwplbrm-anthropic/courses/3n2veylcj0hl/promo-image.1750989653.svg",
+    "link": "https://verify.skilljar.com/c/2zq5zw3ik5cv"
+  },
+  {
+    "title": "Introduction to Model Context Protocol",
+    "issuer": "Anthropic Education",
+    "date": "2026-05-10",
+    "tier": "course",
+    "image": "https://cc.sj-cdn.net/instructor/4hdejjwplbrm-anthropic/courses/47ajyxsragmw/promo-image.1750170896.svg",
+    "link": "https://verify.skilljar.com/c/d3phm8neqxkc"
+  },
+  {
+    "title": "Introduction to agent skills",
+    "issuer": "Anthropic Education",
+    "date": "2026-05-09",
+    "tier": "course",
+    "image": "https://cc.sj-cdn.net/instructor/4hdejjwplbrm-anthropic/courses/377fuwy2g2o8k/promo-image.1771548391.png",
+    "link": "https://verify.skilljar.com/c/zw7s7a9oti5m"
   },
   {
     "title": "Microsoft Certified: Information Security Administrator Associate",

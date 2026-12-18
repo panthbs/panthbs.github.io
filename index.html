@@ -229,6 +229,7 @@
       width: 70px;
       height: 70px;
       margin-bottom: 10px;
+      object-fit: contain;
       filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
     }
     
@@ -354,9 +355,9 @@
 
         <h3 style="margin: 16px 0 12px; font-size: 1rem; color: var(--muted);">Cloud and Data Platforms</h3>
         <div class=skills-pills>
-          <span class=pill><img src=https://www.azureicons.com/static/images/icons/Other/svg/Azure-A.svg alt=AzureA>Microsoft Azure Cloud Platform</span>
-          <span class=pill><img src=https://www.azureicons.com/static/images/icons/AI-and-Machine-Learning/svg/Machine-Learning.svg alt=AzureML>Azure ML</span>
-          <span class=pill><img src=https://www.azureicons.com/static/images/icons/AI-and-Machine-Learning/svg/AI-Studio.svg alt=AI-Studio>Azure AI Studio</span>
+          <span class=pill><img src=https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/azure/azure-original.svg alt="">Microsoft Azure Cloud Platform</span>
+          <span class=pill><img src=https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/azure/azure-original.svg alt="">Azure ML</span>
+          <span class=pill><img src=https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/azure/azure-original.svg alt="">Azure AI Studio</span>
           <span class=pill><img src=https://www.microsoft.com/content/dam/microsoft/final/en-us/microsoft-product-and-services/microsoft-fabric/FBR-Fabric_icon.svg alt=Fabric>Microsoft Fabric</span>
           <span class=pill><img src=https://www.microsoft.com/content/dam/microsoft/final/en-us/microsoft-product-and-services/power-platform/icon-powerBI.svg alt=BI>Microsoft Power BI</span>
           <span class=pill><img src=https://www.gstatic.com/pantheon/images/welcome/supercloud.svg alt=GCP>Google Cloud Platform</span>
@@ -514,7 +515,7 @@
 
     <footer>
       <div>© <span id=year></span> Panthakan Boonsuriyatham • Built with GitHub Pages</div>
-      <div style="margin-top: 8px; font-size: 0.85rem;">Last updated: October 28, 2026</div>
+      <div style="margin-top: 8px; font-size: 0.85rem;">Last updated: December 18, 2026</div>
     </footer>
   </div>
 
@@ -535,7 +536,11 @@
             if (!groups[c.issuer]) { groups[c.issuer] = []; order.push(c.issuer); }
             groups[c.issuer].push(c);
           });
-          var unique = order.filter(function (v, i, a) { return a.indexOf(v) === i; });
+          var issuerOrder = ['Microsoft', 'Anthropic', 'Google Cloud', 'Databricks Academy'];
+          var unique = issuerOrder.filter(function (issuer) { return groups[issuer]; });
+          order.forEach(function (issuer) {
+            if (unique.indexOf(issuer) === -1) unique.push(issuer);
+          });
           var issuerLabel = {
             'Microsoft': 'Microsoft Certified Credentials',
             'Google Cloud': 'Google Cloud Certified Credentials'
