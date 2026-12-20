@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
     
-    <link rel="stylesheet" href="../assets/css/theme.css">
+    <link rel="stylesheet" href="../assets/css/theme.css?v=5">
     <style>
         /* Universal font rule */
         *, button, input, select, textarea {
@@ -66,94 +66,6 @@
         }
         .btn-group button:first-child { border-radius: 6px 0 0 6px; }
         .btn-group button:last-child { border-radius: 0 6px 6px 0; }
-        
-        /* Degree Links */
-        .degree-links {
-            position: fixed;
-            right: 20px;
-            top: 200px;
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-            padding: 15px;
-            background: var(--card-bg);
-            border-radius: 8px;
-            border: 1px solid var(--border);
-            z-index: 100;
-            max-width: 200px;
-            transition: all 0.3s ease;
-        }
-        
-        .degree-links.minimized {
-            padding: 10px;
-            max-width: 50px;
-        }
-        
-        .degree-links.minimized a {
-            display: none;
-        }
-        
-        .degree-toggle {
-            align-self: flex-end;
-            background: var(--accent);
-            color: #F9F8F4;
-            border: none;
-            border-radius: 4px;
-            padding: 5px 10px;
-            cursor: pointer;
-            font-size: 1.2em;
-            margin-bottom: 5px;
-            transition: background 0.2s;
-        }
-        
-        [data-theme="dark"] .degree-toggle {
-            color: #1F1F1F;
-        }
-        
-        .degree-toggle:hover {
-            background: var(--accent);
-            opacity: 0.8;
-        }
-        
-        .degree-links a {
-            color: var(--text-main);
-            text-decoration: none;
-            padding: 10px 12px;
-            border-radius: 6px;
-            border: 1px solid var(--border);
-            background: var(--bg-color);
-            transition: all 0.2s;
-            font-size: 0.85em;
-            cursor: pointer;
-            position: relative;
-            text-align: left;
-        }
-        
-        .degree-links a:hover {
-            background: var(--accent);
-            color: #F9F8F4;
-            transform: translateX(-3px);
-        }
-        
-        .degree-links a.active {
-            background: var(--accent);
-            color: #F9F8F4;
-            border-color: var(--accent);
-        }
-        
-        [data-theme="dark"] .degree-links a:hover {
-            color: #1F1F1F;
-        }
-        
-        [data-theme="dark"] .degree-links a.active {
-            color: #1F1F1F;
-        }
-        
-        @media (max-width: 1200px) {
-            .degree-links {
-                display: none;
-            }
-        }
         
         /* Timeline View */
         .timeline-view {
@@ -495,10 +407,146 @@
         .hidden {
             display: none;
         }
+
+        /* Keep the academic history on a clear vertical rail */
+        html { scroll-behavior: smooth; }
+
+        body {
+            padding-top: 0;
+            background: var(--bg-color);
+        }
+
+        header {
+            position: static;
+            width: min(100%, 1080px);
+            margin: 0 auto;
+            padding: 28px 28px 22px;
+            background: transparent;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .controls {
+            max-width: 920px;
+            padding: 42px 28px 64px;
+        }
+
+        .controls > h1 {
+            margin: 0 0 20px;
+            color: var(--text-main);
+            font-size: clamp(2.2rem, 5vw, 3.6rem);
+            font-weight: 400;
+            letter-spacing: -0.04em;
+            text-align: left;
+        }
+
+        .view-controls { margin-bottom: 26px; text-align: left; }
+
+        .btn-group button {
+            border-color: var(--border);
+            border-radius: 999px !important;
+            background: transparent;
+            color: var(--text-muted);
+        }
+
+        .btn-group button:hover { border-color: var(--accent); background: var(--card-bg); }
+        .btn-group button.active { background: var(--accent); color: #fff; }
+        [data-theme="dark"] .btn-group button.active { color: #202321; }
+
+        .timeline-view {
+            max-width: 820px;
+            margin: 0 auto;
+            padding-left: 52px;
+        }
+
+        .timeline-view::before {
+            left: 20px;
+            width: 2px;
+            background: var(--border);
+        }
+
+        .education-entry {
+            margin-bottom: 26px;
+            padding: 26px 28px;
+            border: 1px solid var(--border);
+            border-left: 3px solid var(--accent);
+            border-radius: 4px;
+            background: var(--card-bg);
+            box-shadow: none;
+            scroll-margin-top: 80px;
+        }
+
+        .education-entry:hover {
+            transform: none;
+            border-color: var(--accent);
+            box-shadow: 0 8px 24px rgba(34, 32, 27, 0.08);
+        }
+
+        .education-entry::before,
+        #phd-cs::before,
+        #mphil-stats::before,
+        #msc-analytics::before,
+        #grad-math::before,
+        #bsc-math::before {
+            content: "";
+            left: -43px;
+            top: 30px;
+            width: 14px;
+            height: 14px;
+            border: 4px solid var(--bg-color);
+            border-radius: 50%;
+            background: var(--accent);
+            font-size: 0;
+        }
+
+        .degree-title {
+            margin-bottom: 8px;
+            color: var(--text-main);
+            font-size: 1.35rem;
+            line-height: 1.35;
+        }
+
+        .institution { color: var(--text-muted); }
+        .duration { color: var(--accent); font-weight: 600; }
+        .description { max-width: 70ch; color: var(--text-muted); }
+
+        .achievements h4 { color: var(--accent); }
+        .degree-buttons button {
+            border-radius: 3px;
+            background: var(--accent);
+        }
+
+        .documents-view { max-width: 920px; margin: 0 auto; }
+
+        @media (max-width: 1100px) {
+            body { padding-top: 0; }
+            header {
+                flex-direction: column;
+                align-items: stretch;
+                padding: 20px 18px;
+            }
+            .header-right { width: 100%; align-items: flex-start; }
+        }
+
+        @media (max-width: 640px) {
+            .controls { padding: 32px 18px 48px; }
+            .timeline-view { padding-left: 34px; }
+            .timeline-view::before { left: 12px; }
+            .education-entry { padding: 20px; }
+            .education-entry::before,
+            #phd-cs::before,
+            #mphil-stats::before,
+            #msc-analytics::before,
+            #grad-math::before,
+            #bsc-math::before {
+                left: -31px;
+                width: 12px;
+                height: 12px;
+            }
+        }
     </style>
 </head>
 <body>
-    <header>
+    <header class="site-header">
       <div class="brand">
         <img src="../assets/images/profile_2025.JPG" alt="Panthakan Seenam Boonsuriyatham" class="avatar">
         <div>
@@ -525,23 +573,23 @@
                 <path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zM7.369 4.378c.525 0 .947.431.947.947s-.422.947-.947.947a.95.95 0 0 1-.947-.947c0-.525.422-.947.947-.947zm-.722 3.038h1.444v10.041H6.647V7.416zm3.562 0h3.9c3.712 0 5.344 2.653 5.344 5.025 0 2.578-2.016 5.016-5.325 5.016h-3.919V7.416zm1.444 1.303v7.444h2.297c2.359 0 3.881-1.303 3.881-3.722 0-2.131-1.481-3.722-3.881-3.722h-2.297z"/>
               </svg>
             </a>
+            <a href="mailto:panthakan@fusionsol.com" aria-label="Contact Me">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                <path d="m3 7 9 6 9-6"/>
+              </svg>
+            </a>
           </span>
-          <a class="btn" href="mailto:panthakan@fusionsol.com">Contact Me</a>
-          <button class="theme-toggle" id="theme-btn" aria-label="Switch to dark mode">🌙</button>
         </div>
-        <nav aria-label="Primary">
-          <a href="../">Home</a>
-          <span class="separator">|</span>
-          <a href="../projects/">Projects</a>
-          <span class="separator">|</span>
-          <a href="../certifications/">Certifications</a>
-          <span class="separator">|</span>
-          <a href="./">Education</a>
-          <span class="separator">|</span>
-          <a href="../cv/">CV</a>
-        </nav>
       </div>
     </header>
+    <nav class="site-section-nav" aria-label="Primary">
+      <a href="../">Home</a>
+      <a href="../projects/">Work</a>
+      <a href="../education/">Education</a>
+      <a href="../certifications/">Certifications</a>
+      <a href="../talks/">Talks</a>
+    </nav>
 
     <div class="controls">
         <h1>Education & Academic Activities</h1>
@@ -551,16 +599,6 @@
                 <button onclick="switchView('timeline')" id="btn-timeline" class="active">Timeline</button>
                 <button onclick="switchView('documents')" id="btn-documents">Documents</button>
             </div>
-        </div>
-
-        <!-- Degree Quick Links -->
-        <div class="degree-links" id="degree-links">
-            <button class="degree-toggle" id="degree-toggle" onclick="toggleDegreeLinks()" title="Minimize/Maximize">−</button>
-            <a href="#phd-cs" onclick="scrollToDegree(event, 'phd-cs')">Ph.D. Computer Science</a>
-            <a href="#mphil-stats" onclick="scrollToDegree(event, 'mphil-stats')">M.Phil. Statistics</a>
-            <a href="#msc-analytics" onclick="scrollToDegree(event, 'msc-analytics')">M.Sc. Data Analytics</a>
-            <a href="#grad-math" onclick="scrollToDegree(event, 'grad-math')">M.Sc.* Mathematics</a>
-            <a href="#bsc-math" onclick="scrollToDegree(event, 'bsc-math')">B.Sc. Mathematics</a>
         </div>
 
         <!-- Timeline View -->
@@ -577,7 +615,25 @@
                     <ul>
                         <li>Research in Information Retrieval systems</li>
                         <li>Focus on AI-driven search and recommendation systems</li>
+                        <li>NTCIR-19 Best Oral Presentation Award for the RegCom Task</li>
                     </ul>
+                </div>
+                <div class="degree-buttons">
+                    <button class="view-work-btn" onclick="toggleDocuments('phd-work')">View Work</button>
+                </div>
+                <div class="degree-documents" id="phd-work">
+                    <h4>Ph.D. Research Work</h4>
+                    <div class="doc-grid">
+                        <div class="doc-item" onclick="window.open('./documents/materials/ntcir19-regcom-paper.pdf', '_blank')">
+                            RegCom Proceedings Paper
+                        </div>
+                        <div class="doc-item" onclick="window.open('./documents/materials/ntcir19-regcom-poster.pdf', '_blank')">
+                            RegCom Poster
+                        </div>
+                        <div class="doc-item" onclick="window.open('./documents/materials/ntcir19-regcom-presentation.pdf', '_blank')">
+                            RegCom Oral Presentation
+                        </div>
+                    </div>
                 </div>
             </div>
 
@@ -741,6 +797,22 @@
         <!-- Documents View -->
         <div class="documents-view" id="documents-view">
             <div class="doc-category">
+                <h2>Ph.D. Computer Science - Chulalongkorn University</h2>
+                <h3>NTCIR-19 RegCom Task</h3>
+                <div class="doc-grid">
+                    <div class="doc-item" onclick="window.open('./documents/materials/ntcir19-regcom-paper.pdf', '_blank')">
+                        Proceedings Paper
+                    </div>
+                    <div class="doc-item" onclick="window.open('./documents/materials/ntcir19-regcom-poster.pdf', '_blank')">
+                        Poster
+                    </div>
+                    <div class="doc-item" onclick="window.open('./documents/materials/ntcir19-regcom-presentation.pdf', '_blank')">
+                        Oral Presentation
+                    </div>
+                </div>
+            </div>
+
+            <div class="doc-category">
                 <h2>M.Phil. Statistics - University of Glasgow</h2>
                 <h3>Research Work</h3>
                 <div class="doc-grid">
@@ -851,91 +923,17 @@
         // View switching
         function switchView(view) {
             document.querySelectorAll('.btn-group button').forEach(btn => btn.classList.remove('active'));
-            const degreeLinks = document.getElementById('degree-links');
             
             if (view === 'timeline') {
                 document.getElementById('timeline-view').style.display = 'block';
                 document.getElementById('documents-view').classList.remove('active');
                 document.getElementById('btn-timeline').classList.add('active');
-                degreeLinks.style.display = 'flex';
             } else if (view === 'documents') {
                 document.getElementById('timeline-view').style.display = 'none';
                 document.getElementById('documents-view').classList.add('active');
                 document.getElementById('btn-documents').classList.add('active');
-                degreeLinks.style.display = 'none';
             }
         }
-
-        // Scroll to degree
-        function scrollToDegree(event, degreeId) {
-            event.preventDefault();
-            const element = document.getElementById(degreeId);
-            if (element) {
-                const headerOffset = 160;
-                const elementPosition = element.getBoundingClientRect().top;
-                const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
-
-                window.scrollTo({
-                    top: offsetPosition,
-                    behavior: 'smooth'
-                });
-                
-                // Force update the active link after scrolling completes
-                setTimeout(() => {
-                    updateActiveDegreeLink();
-                }, 600);
-            }
-        }
-
-        // Toggle degree links visibility
-        function toggleDegreeLinks() {
-            const degreeLinks = document.getElementById('degree-links');
-            const toggleBtn = document.getElementById('degree-toggle');
-            
-            if (degreeLinks.classList.contains('minimized')) {
-                degreeLinks.classList.remove('minimized');
-                toggleBtn.textContent = '−'; // Minus sign
-            } else {
-                degreeLinks.classList.add('minimized');
-                toggleBtn.textContent = '+'; // Plus sign
-            }
-        }
-
-        // Highlight active degree link on scroll
-        function updateActiveDegreeLink() {
-            const sections = ['phd-cs', 'mphil-stats', 'msc-analytics', 'grad-math', 'bsc-math'];
-            const degreeLinks = document.querySelectorAll('.degree-links a');
-            
-            let currentSection = '';
-            const scrollPosition = window.scrollY + 200; // Match with scroll offset
-            
-            // Find which section we're currently in
-            for (let i = 0; i < sections.length; i++) {
-                const element = document.getElementById(sections[i]);
-                if (element) {
-                    const offsetTop = element.offsetTop;
-                    const offsetHeight = element.offsetHeight;
-                    
-                    // Check if scroll position is within this section's boundaries
-                    if (scrollPosition >= offsetTop && scrollPosition < offsetTop + offsetHeight) {
-                        currentSection = sections[i];
-                        break; // Stop once we find the current section
-                    }
-                }
-            }
-            
-            // Update active state - only highlight if we're actually in a section
-            degreeLinks.forEach(link => {
-                link.classList.remove('active');
-                if (currentSection && link.getAttribute('onclick').includes(currentSection)) {
-                    link.classList.add('active');
-                }
-            });
-        }
-        
-        // Add scroll listener
-        window.addEventListener('scroll', updateActiveDegreeLink);
-        window.addEventListener('load', updateActiveDegreeLink);
 
         // Document viewer with multi-page support
         let currentDocPages = [];

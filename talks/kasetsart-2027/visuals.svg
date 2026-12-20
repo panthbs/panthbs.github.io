@@ -1,0 +1,288 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .ground { fill:#e6e2dd }
+    .sheet { fill:#f9f8f4 }
+    .line { fill:none; stroke:#6a9679; stroke-width:4; stroke-linecap:round; stroke-linejoin:round }
+    .thin { fill:none; stroke:#a69b95; stroke-width:3; stroke-linecap:round }
+    .dark { fill:#1c1c1c }
+    .green { fill:#6a9679 }
+    .mint { fill:#c7d8cd }
+    .orange { fill:#4a3b32 }
+    .soft-orange { fill:#d6cec6 }
+    .label { font:700 22px 'Tinos',Georgia,serif; fill:#1c1c1c }
+    .text { font:400 18px 'Tinos',Georgia,serif; fill:#4a3b32 }
+    .tiny { font:700 15px 'Tinos',Georgia,serif; fill:#4a3b32 }
+    .white { fill:#f9f8f4 }
+  </style>
+  <symbol id="cover-ai" viewBox="0 0 640 480">
+    <circle cx="320" cy="240" r="205" fill="#333333"/><circle cx="320" cy="240" r="157" fill="none" stroke="#8abfb0" stroke-width="2"/><circle cx="320" cy="240" r="108" fill="none" stroke="#8abfb0" stroke-width="2"/>
+    <path d="M170 125L268 184 397 120 478 244 360 303 229 339 156 255 268 184 360 303 478 244M229 339L320 411 360 303M397 120L360 303" fill="none" stroke="#8abfb0" stroke-width="3" opacity=".8"/>
+    <g fill="#eaeaea"><circle cx="170" cy="125" r="10"/><circle cx="268" cy="184" r="14"/><circle cx="397" cy="120" r="10"/><circle cx="478" cy="244" r="14"/><circle cx="360" cy="303" r="15"/><circle cx="229" cy="339" r="10"/><circle cx="156" cy="255" r="9"/><circle cx="320" cy="411" r="9"/></g><circle cx="320" cy="240" r="35" fill="#8abfb0"/><text x="320" y="249" text-anchor="middle" class="label">AI</text>
+  </symbol>
+  <symbol id="cover-research" viewBox="0 0 640 480">
+    <circle cx="320" cy="240" r="205" fill="#333333"/><rect x="128" y="110" width="216" height="255" rx="8" fill="#e6e2dd"/><rect x="164" y="80" width="216" height="255" rx="8" fill="#f9f8f4"/>
+    <path d="M205 140H337M205 175H318M205 210H304M205 245H275" class="thin"/><circle cx="379" cy="260" r="76" fill="#c7d8cd" stroke="#6a9679" stroke-width="11"/><path d="M432 315L498 384" stroke="#8abfb0" stroke-width="20" stroke-linecap="round"/><path d="M349 260L370 280 410 235" class="line"/>
+  </symbol>
+  <symbol id="cover-writing" viewBox="0 0 640 480">
+    <circle cx="320" cy="240" r="205" fill="#333333"/><rect x="168" y="75" width="268" height="330" rx="8" fill="#f9f8f4"/><rect x="201" y="116" width="140" height="16" rx="8" fill="#6a9679"/>
+    <path d="M203 167H390M203 200H390M203 233H350M203 266H340M203 299H300" class="thin"/><path d="M337 347L432 252 462 282 367 377 330 384Z" fill="#8abfb0"/><path d="M432 252L445 239Q451 233 458 240L474 256Q481 263 475 269L462 282Z" fill="#a69b95"/><path d="M330 384L337 347 367 377Z" fill="#1c1c1c"/>
+  </symbol>
+  <symbol id="cover-presentation" viewBox="0 0 640 480">
+    <circle cx="320" cy="240" r="205" fill="#333333"/><rect x="100" y="91" width="440" height="276" rx="10" fill="#f9f8f4"/><rect x="128" y="124" width="168" height="15" rx="7" fill="#6a9679"/><path d="M130 175H268M130 206H247M130 237H270" class="thin"/><path d="M330 299V195M382 299V165M434 299V225" stroke="#6a9679" stroke-width="32" stroke-linecap="round"/><path d="M300 390L320 367 340 390" fill="none" stroke="#c7d8cd" stroke-width="8" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="hierarchy" viewBox="0 0 640 480">
+    <rect x="28" y="40" width="584" height="400" rx="24" class="ground"/><rect x="62" y="95" width="510" height="310" rx="18" class="sheet"/><rect x="105" y="152" width="425" height="220" rx="16" fill="#c7d8cd"/><rect x="150" y="215" width="335" height="125" rx="14" fill="#8ab39a"/>
+    <text x="80" y="78" class="label">ARTIFICIAL INTELLIGENCE</text><text x="84" y="133" class="label">MACHINE LEARNING</text><text x="130" y="190" class="label">DEEP LEARNING</text><text x="177" y="270" class="label">EXAMPLE: LLMs</text><text x="177" y="300" class="text">generative deep learning</text>
+  </symbol>
+  <symbol id="tokens" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><text x="68" y="112" class="label">FROM TEXT TO RESPONSE</text>
+    <rect x="68" y="156" width="142" height="76" rx="12" class="sheet"/><rect x="250" y="156" width="142" height="76" rx="12" class="sheet"/><rect x="432" y="156" width="142" height="76" rx="12" class="sheet"/>
+    <text x="139" y="201" text-anchor="middle" class="label">TEXT</text><text x="321" y="201" text-anchor="middle" class="label">TOKENS</text><text x="503" y="201" text-anchor="middle" class="label">MODEL</text>
+    <path d="M213 194H243M395 194H425" class="line"/><path d="M233 184L243 194 233 204M415 184L425 194 415 204" class="line"/>
+    <rect x="118" y="290" width="403" height="78" rx="14" fill="#c7d8cd"/><text x="320" y="324" text-anchor="middle" class="label">NEXT TOKEN → REPEAT</text><text x="320" y="351" text-anchor="middle" class="text">A generated response, not a fact check</text>
+  </symbol>
+  <symbol id="attention" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><text x="68" y="110" class="label">CONTEXT CONNECTIONS</text>
+    <path d="M130 200Q260 50 455 200M250 200Q330 110 455 200M365 200Q410 160 455 200" fill="none" stroke="#6a9679" stroke-width="4"/><circle cx="455" cy="200" r="15" class="orange"/>
+    <rect x="65" y="238" width="105" height="68" rx="12" class="sheet"/><rect x="183" y="238" width="105" height="68" rx="12" class="sheet"/><rect x="301" y="238" width="105" height="68" rx="12" class="sheet"/><rect x="419" y="238" width="146" height="68" rx="12" fill="#c7d8cd"/>
+    <text x="118" y="280" text-anchor="middle" class="label">rice</text><text x="235" y="280" text-anchor="middle" class="label">needs</text><text x="353" y="280" text-anchor="middle" class="label">water</text><text x="492" y="280" text-anchor="middle" class="label">its yield</text><text x="69" y="366" class="text">Earlier context can inform a later token.</text>
+  </symbol>
+  <symbol id="retrieval" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><text x="68" y="108" class="label">RETRIEVAL-AUGMENTED ANSWER</text>
+    <rect x="70" y="154" width="125" height="72" rx="12" class="sheet"/><rect x="257" y="154" width="125" height="72" rx="12" class="sheet"/><rect x="444" y="154" width="125" height="72" rx="12" class="sheet"/>
+    <text x="132" y="198" text-anchor="middle" class="label">ASK</text><text x="319" y="198" text-anchor="middle" class="label">FIND</text><text x="506" y="198" text-anchor="middle" class="label">DRAFT</text><path d="M199 190H251M386 190H438" class="line"/><path d="M240 180L251 190 240 200M427 180L438 190 427 200" class="line"/>
+    <rect x="120" y="285" width="400" height="74" rx="12" fill="#c7d8cd"/><text x="320" y="330" text-anchor="middle" class="label">HUMAN CHECKS THE SOURCE</text><path d="M506 233V260H320V277" class="line"/>
+  </symbol>
+  <symbol id="prompt" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><text x="68" y="108" class="label">ANATOMY OF A PROMPT</text>
+    <g><rect x="70" y="145" width="235" height="77" rx="10" class="sheet"/><rect x="330" y="145" width="235" height="77" rx="10" class="sheet"/><rect x="70" y="239" width="235" height="77" rx="10" class="sheet"/><rect x="330" y="239" width="235" height="77" rx="10" class="sheet"/></g>
+    <text x="91" y="180" class="label">01 · GOAL</text><text x="91" y="202" class="tiny">What is the task?</text><text x="351" y="180" class="label">02 · CONTEXT</text><text x="351" y="202" class="tiny">Who and why?</text><text x="91" y="274" class="label">03 · SOURCES</text><text x="91" y="296" class="tiny">What may be used?</text><text x="351" y="274" class="label">04 · OUTPUT</text><text x="351" y="296" class="tiny">Format and checks</text><text x="70" y="365" class="text">Revise → inspect → verify</text>
+  </symbol>
+  <symbol id="safety" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><text x="68" y="108" class="label">CHECK BEFORE SHARING</text>
+    <rect x="70" y="143" width="500" height="68" rx="11" class="sheet"/><rect x="70" y="225" width="500" height="68" rx="11" class="sheet"/><rect x="70" y="307" width="500" height="68" rx="11" class="sheet"/>
+    <circle cx="104" cy="177" r="13" class="green"/><circle cx="104" cy="259" r="13" class="orange"/><circle cx="104" cy="341" r="13" fill="#4a3b32"/><text x="135" y="184" class="label">Fictional practice data</text><text x="135" y="266" class="label">Published material: check terms</text><text x="135" y="348" class="label">Sensitive data: seek approval</text>
+  </symbol>
+  <symbol id="workflow" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><text x="68" y="108" class="label">THE EVIDENCE WORKFLOW</text>
+    <path d="M185 178H455V328H185Z" fill="none" stroke="#a69b95" stroke-width="4" stroke-dasharray="8 8"/>
+    <rect x="75" y="143" width="220" height="76" rx="12" class="sheet"/><rect x="345" y="143" width="220" height="76" rx="12" class="sheet"/><rect x="75" y="290" width="220" height="76" rx="12" class="sheet"/><rect x="345" y="290" width="220" height="76" rx="12" class="sheet"/>
+    <text x="185" y="190" text-anchor="middle" class="label">QUESTION</text><text x="455" y="190" text-anchor="middle" class="label">SEARCH</text><text x="185" y="337" text-anchor="middle" class="label">SYNTHESIZE</text><text x="455" y="337" text-anchor="middle" class="label">APPRAISE</text><circle cx="320" cy="255" r="31" class="orange"/><text x="320" y="262" text-anchor="middle" class="tiny white">VERIFY</text>
+  </symbol>
+  <symbol id="venn" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><text x="68" y="108" class="label">SEARCH SETS</text>
+    <circle cx="260" cy="235" r="118" fill="#6a9679" fill-opacity=".72"/><circle cx="378" cy="235" r="118" fill="#a69b95" fill-opacity=".72"/>
+    <text x="196" y="240" class="label">RICE</text><text x="375" y="240" class="label">AWD</text><text x="319" y="242" text-anchor="middle" class="tiny">AND</text><text x="110" y="398" class="text">OR = either set · AND = shared area</text>
+  </symbol>
+  <symbol id="reading" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><rect x="88" y="85" width="327" height="316" rx="10" class="sheet"/>
+    <rect x="122" y="120" width="215" height="14" rx="7" class="green"/><path d="M122 167H377M122 199H350M122 231H376M122 263H338M122 295H373M122 327H315" class="thin"/><rect x="118" y="215" width="235" height="25" fill="#c7d8cd" opacity=".65"/><path d="M424 165H525M424 255H525M424 345H525" class="line"/><text x="438" y="153" class="tiny">GOAL</text><text x="438" y="243" class="tiny">METHOD</text><text x="438" y="333" class="tiny">RESULT</text>
+  </symbol>
+  <symbol id="papers" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><text x="68" y="108" class="label">COMPARE CONTEXT, NOT JUST RESULTS</text>
+    <rect x="70" y="144" width="235" height="225" rx="12" class="sheet"/><rect x="335" y="144" width="235" height="225" rx="12" class="sheet"/><text x="94" y="190" class="label">PAPER A</text><text x="359" y="190" class="label">PAPER B</text>
+    <path d="M95 220H273M95 250H245M95 280H263M360 220H538M360 250H510M360 280H530" class="thin"/><rect x="95" y="311" width="100" height="24" rx="12" fill="#c7d8cd"/><rect x="360" y="311" width="100" height="24" rx="12" class="soft-orange"/><text x="105" y="328" class="tiny">DROUGHT</text><text x="371" y="328" class="tiny">AWD</text>
+  </symbol>
+  <symbol id="imrad" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><text x="68" y="108" class="label">MANUSCRIPT STRUCTURE</text>
+    <rect x="75" y="140" width="490" height="54" rx="9" class="sheet"/><rect x="75" y="207" width="490" height="54" rx="9" class="sheet"/><rect x="75" y="274" width="490" height="54" rx="9" class="sheet"/><rect x="75" y="341" width="490" height="54" rx="9" class="sheet"/>
+    <text x="98" y="175" class="label">I</text><text x="145" y="175" class="text">Introduction · why?</text><text x="98" y="242" class="label">M</text><text x="145" y="242" class="text">Methods · what was done?</text><text x="98" y="309" class="label">R</text><text x="145" y="309" class="text">Results · what was observed?</text><text x="98" y="376" class="label">D</text><text x="145" y="376" class="text">Discussion · what does it mean?</text>
+  </symbol>
+  <symbol id="claim" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><text x="68" y="108" class="label">TRACE EACH CLAIM</text>
+    <rect x="82" y="148" width="476" height="58" rx="10" class="sheet"/><rect x="82" y="232" width="476" height="58" rx="10" class="sheet"/><rect x="82" y="316" width="476" height="58" rx="10" fill="#c7d8cd"/>
+    <text x="320" y="185" text-anchor="middle" class="label">CLAIM</text><text x="320" y="269" text-anchor="middle" class="label">DATA OR ORIGINAL SOURCE</text><text x="320" y="353" text-anchor="middle" class="label">HUMAN VERIFICATION</text><path d="M320 209V227M320 293V311" class="line"/>
+  </symbol>
+  <symbol id="revisions" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><text x="68" y="108" class="label">REVIEW IN LAYERS</text>
+    <path d="M105 170H535M105 225H535M105 280H535M105 335H535" stroke="#a69b95" stroke-width="4"/><circle cx="120" cy="170" r="20" class="green"/><circle cx="120" cy="225" r="20" class="green"/><circle cx="120" cy="280" r="20" class="green"/><circle cx="120" cy="335" r="20" class="orange"/>
+    <text x="160" y="178" class="label">ARGUMENT</text><text x="160" y="233" class="label">EVIDENCE</text><text x="160" y="288" class="label">STRUCTURE</text><text x="160" y="343" class="label">LANGUAGE</text>
+  </symbol>
+  <symbol id="story" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><text x="68" y="108" class="label">A RESEARCH STORY</text>
+    <path d="M105 310C180 310 201 165 320 165S462 310 535 250" fill="none" stroke="#6a9679" stroke-width="6"/><circle cx="105" cy="310" r="16" class="green"/><circle cx="320" cy="165" r="16" class="orange"/><circle cx="535" cy="250" r="16" class="green"/>
+    <text x="68" y="354" class="label">QUESTION</text><text x="270" y="132" class="label">EVIDENCE</text><text x="448" y="295" class="label">MEANING</text><text x="68" y="405" class="text">Lead the audience from problem to takeaway.</text>
+  </symbol>
+  <symbol id="poster" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><rect x="138" y="66" width="364" height="350" rx="8" class="sheet"/><rect x="158" y="86" width="324" height="57" rx="5" fill="#6a9679"/><text x="320" y="121" text-anchor="middle" class="label">RESEARCH QUESTION</text>
+    <rect x="158" y="160" width="146" height="105" rx="5" fill="#e6e2dd"/><rect x="321" y="160" width="161" height="105" rx="5" fill="#e6e2dd"/><rect x="158" y="282" width="324" height="62" rx="5" class="soft-orange"/><text x="182" y="203" class="tiny">APPROACH</text><text x="344" y="203" class="tiny">EVIDENCE</text><text x="182" y="319" class="tiny">TAKEAWAY + LIMITATIONS</text><path d="M165 370H440M165 387H345" class="thin"/>
+  </symbol>
+  <symbol id="slides" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><rect x="98" y="109" width="324" height="220" rx="8" fill="#c7d8cd"/><rect x="139" y="141" width="324" height="220" rx="8" class="sheet"/><rect x="180" y="173" width="324" height="220" rx="8" fill="#f9f8f4" stroke="#a69b95" stroke-width="3"/>
+    <rect x="208" y="205" width="196" height="13" rx="6" class="green"/><path d="M210 257H448M210 286H420M210 315H440" class="thin"/><text x="208" y="360" class="tiny">ONE IDEA · ONE SLIDE</text>
+  </symbol>
+  <symbol id="access" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><text x="68" y="108" class="label">DESIGN FOR MORE PEOPLE</text>
+    <rect x="70" y="146" width="220" height="96" rx="12" class="sheet"/><rect x="340" y="146" width="220" height="96" rx="12" class="sheet"/><rect x="70" y="264" width="220" height="96" rx="12" class="sheet"/><rect x="340" y="264" width="220" height="96" rx="12" class="sheet"/>
+    <text x="92" y="183" class="label">Aa</text><text x="92" y="214" class="text">Readable type</text><text x="361" y="183" class="label">◐</text><text x="361" y="214" class="text">Contrast</text><text x="92" y="301" class="label">◼ ● ▲</text><text x="92" y="332" class="text">Labels + shapes</text><text x="361" y="301" class="label">ALT</text><text x="361" y="332" class="text">Text equivalent</text>
+  </symbol>
+  <symbol id="yield" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><text x="68" y="102" class="label">FICTIONAL RICE YIELDS</text><text x="68" y="133" class="text">Individual values · tonnes per hectare</text>
+    <path d="M100 340H500M100 165V340" class="line"/><path d="M100 340V350M180 340V350M260 340V350M340 340V350M420 340V350M500 340V350" class="line"/>
+    <text x="100" y="374" text-anchor="middle" class="tiny">3.6</text><text x="180" y="374" text-anchor="middle" class="tiny">3.8</text><text x="260" y="374" text-anchor="middle" class="tiny">4.0</text><text x="340" y="374" text-anchor="middle" class="tiny">4.2</text><text x="420" y="374" text-anchor="middle" class="tiny">4.4</text><text x="500" y="374" text-anchor="middle" class="tiny">4.6</text>
+    <text x="110" y="205" class="tiny">CONTINUOUS</text><circle cx="260" cy="224" r="8" class="green"/><circle cx="340" cy="224" r="8" class="green"/><circle cx="180" cy="224" r="8" class="green"/><circle cx="260" cy="243" r="8" class="green"/>
+    <text x="110" y="281" class="tiny">AWD</text><circle cx="380" cy="300" r="8" class="orange"/><circle cx="300" cy="300" r="8" class="orange"/><circle cx="420" cy="300" r="8" class="orange"/><circle cx="340" cy="300" r="8" class="orange"/><text x="68" y="412" class="tiny">DESCRIPTIVE ONLY · NOT A REAL STUDY</text>
+  </symbol>
+  <symbol id="classify-generate" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><text x="68" y="108" class="label">TWO DIFFERENT TASKS</text>
+    <rect x="70" y="145" width="500" height="92" rx="12" class="sheet"/><rect x="70" y="255" width="500" height="92" rx="12" class="sheet"/>
+    <path d="M105 211Q98 166 154 164Q158 206 105 211ZM108 209L148 171" class="line"/><text x="190" y="182" class="label">IMAGE → CATEGORY</text><text x="190" y="211" class="text">Predict a label or probability</text>
+    <rect x="100" y="276" width="59" height="48" rx="8" class="mint"/><text x="110" y="307" class="label">?</text><text x="190" y="292" class="label">QUESTION → TEXT</text><text x="190" y="321" class="text">Generate a response to inspect</text><text x="70" y="389" class="tiny">NEITHER OUTPUT IS A VERIFIED DIAGNOSIS</text>
+  </symbol>
+  <symbol id="plant-usecase" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><text x="68" y="108" class="label">REAL EXAMPLE · LEAF CLASSIFICATION</text>
+    <rect x="70" y="147" width="500" height="96" rx="11" class="sheet"/><path d="M104 220Q97 171 158 166Q162 214 104 220ZM108 217L152 174" class="line"/>
+    <text x="190" y="186" class="label">CONTROLLED IMAGES</text><text x="190" y="216" class="text">54,306 leaf images in the study</text>
+    <path d="M320 250V273M310 263L320 273 330 263" class="line"/><rect x="70" y="281" width="500" height="72" rx="11" class="sheet"/><text x="94" y="311" class="label">CLASSIFY → VALIDATE</text><text x="94" y="335" class="text">Field performance needs separate evaluation</text>
+    <text x="70" y="392" class="tiny">MOHANTY ET AL. (2016) · ILLUSTRATIVE LEAF</text>
+  </symbol>
+  <symbol id="embedding-map" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><text x="68" y="108" class="label">AN ILLUSTRATIVE VECTOR SPACE</text>
+    <path d="M112 350H539M112 350V160" class="thin"/><circle cx="260" cy="215" r="13" class="green"/><circle cx="320" cy="245" r="13" class="green"/><circle cx="470" cy="300" r="13" class="orange"/>
+    <path d="M273 220L307 239" stroke="#6a9679" stroke-width="3" stroke-dasharray="6 6"/><text x="225" y="194" class="label">rice</text><text x="327" y="252" class="label">paddy</text><text x="477" y="307" class="label">tomato</text>
+    <text x="68" y="399" class="text">Illustrative positions, not measured embeddings.</text>
+  </symbol>
+  <symbol id="model-choices" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><text x="68" y="108" class="label">CHOOSE BY TASK</text>
+    <rect x="70" y="145" width="500" height="64" rx="10" class="sheet"/><rect x="70" y="225" width="500" height="64" rx="10" class="sheet"/><rect x="70" y="305" width="500" height="64" rx="10" class="sheet"/>
+    <text x="90" y="184" class="label">TEXT MODEL</text><text x="355" y="184" class="text">drafts a response</text>
+    <text x="90" y="264" class="label">EMBEDDING MODEL</text><text x="355" y="264" class="text">represents similarity</text>
+    <text x="90" y="344" class="label">IMAGE GENERATOR</text><text x="355" y="344" class="text">creates an illustration</text>
+  </symbol>
+  <symbol id="prompt-steps" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><text x="68" y="108" class="label">PROMPT ITERATION</text>
+    <rect x="70" y="142" width="500" height="89" rx="11" class="sheet"/><text x="92" y="174" class="tiny">START</text><text x="92" y="205" class="label">“Explain AWD.”</text>
+    <path d="M320 239V265M310 255L320 265 330 255" class="line"/><rect x="70" y="274" width="500" height="102" rx="11" class="sheet"/><text x="92" y="307" class="tiny">ADD AUDIENCE + SCOPE + CHECK</text><text x="92" y="337" class="text">Explain AWD to a graduate student.</text><text x="92" y="360" class="text">Identify claims requiring evidence.</text>
+  </symbol>
+  <symbol id="chat-mock" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><rect x="70" y="85" width="500" height="300" rx="12" class="sheet"/><path d="M70 130H570" class="thin"/><text x="94" y="114" class="tiny">ILLUSTRATIVE CHAT · NOT A PRODUCT SCREENSHOT</text>
+    <rect x="140" y="154" width="395" height="62" rx="12" class="mint"/><text x="158" y="180" class="text">Suggest factors affecting rice yield.</text><text x="158" y="200" class="tiny">USER PROMPT</text>
+    <rect x="94" y="236" width="410" height="95" rx="12" fill="#e6e2dd"/><text x="112" y="264" class="text">Possible factors: water and weather.</text><text x="112" y="290" class="text">Check each claim against sources.</text><text x="112" y="314" class="tiny">ILLUSTRATIVE RESPONSE</text>
+  </symbol>
+  <symbol id="search-mock" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><rect x="70" y="82" width="500" height="318" rx="12" class="sheet"/><text x="92" y="110" class="tiny">EXAMPLE SEARCH · NOT A PRODUCT SCREENSHOT</text>
+    <rect x="92" y="128" width="454" height="47" rx="8" class="mint"/><text x="110" y="158" class="text">rice AND irrigation AND yield</text>
+    <text x="94" y="210" class="label">AWD in ratoon rice</text><text x="94" y="237" class="text">Zhang et al. · 2026 · examine original</text><path d="M94 252H544" class="thin"/>
+    <text x="94" y="285" class="label">Rice yield under drought</text><text x="94" y="312" class="text">Torres and Henry · 2018 · check relevance</text><path d="M94 327H544" class="thin"/><text x="94" y="365" class="tiny">SHORT LABELS, NOT THE FULL PAPER TITLES</text>
+  </symbol>
+  <symbol id="record-check" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><rect x="77" y="90" width="486" height="305" rx="12" class="sheet"/>
+    <text x="106" y="129" class="label">A PAPER RECORD</text><path d="M106 145H532" class="thin"/><text x="106" y="181" class="tiny">AUTHOR</text><text x="240" y="181" class="text">Zhang et al.</text><text x="106" y="223" class="tiny">YEAR</text><text x="240" y="223" class="text">2026</text><text x="106" y="265" class="tiny">DOI</text><text x="240" y="265" class="text">10.1186/s12870-026-09118-0</text><text x="106" y="307" class="tiny">CHECK</text><text x="240" y="307" class="text">Open the original study</text>
+    <text x="106" y="363" class="tiny">A MATCHING DOI IDENTIFIES A RECORD, NOT PROOF</text>
+  </symbol>
+  <symbol id="query-map" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><text x="68" y="108" class="label">FROM QUESTION TO SEARCH TERMS</text>
+    <rect x="70" y="145" width="500" height="62" rx="10" class="sheet"/><rect x="70" y="225" width="500" height="62" rx="10" class="sheet"/><rect x="70" y="305" width="500" height="62" rx="10" class="sheet"/>
+    <text x="92" y="183" class="label">CROP</text><text x="248" y="183" class="text">rice OR paddy</text><text x="92" y="263" class="label">METHOD</text><text x="248" y="263" class="text">“alternate wetting and drying” OR AWD</text><text x="92" y="343" class="label">OUTCOME</text><text x="248" y="343" class="text">yield OR productivity</text>
+    <text x="70" y="405" class="tiny">COMBINE CONCEPT GROUPS WITH AND</text>
+  </symbol>
+  <symbol id="study-designs" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><text x="68" y="108" class="label">ASK WHAT THE AUTHORS DID</text>
+    <rect x="70" y="145" width="500" height="64" rx="10" class="sheet"/><rect x="70" y="225" width="500" height="64" rx="10" class="sheet"/><rect x="70" y="305" width="500" height="64" rx="10" class="sheet"/>
+    <text x="92" y="184" class="label">EXPERIMENT</text><text x="330" y="184" class="text">Intervention assigned</text><text x="92" y="264" class="label">OBSERVATION</text><text x="330" y="264" class="text">Exposures observed</text><text x="92" y="344" class="label">REVIEW</text><text x="330" y="344" class="text">Studies synthesized</text>
+  </symbol>
+  <symbol id="real-study" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><text x="68" y="105" class="label">REAL STUDY · RATOON RICE</text>
+    <rect x="70" y="137" width="500" height="87" rx="11" class="sheet"/><text x="92" y="169" class="label">2020–2021</text><text x="92" y="200" class="text">T1 and T3 main-season yield higher than CK</text><path d="M520 197V163M508 175L520 163 532 175" class="line"/>
+    <rect x="70" y="240" width="500" height="87" rx="11" class="sheet"/><text x="92" y="272" class="label">2022</text><text x="92" y="303" class="text">T1 and T3 main-season yield lower than CK</text><path d="M520 265V299M508 287L520 299 532 287" class="line"/>
+    <text x="70" y="365" class="tiny">ZHANG ET AL. (2026) · CHECK THE ORIGINAL STUDY</text><text x="70" y="389" class="tiny">SPECIFIC TREATMENTS AND SITE; NOT A UNIVERSAL RESULT</text>
+  </symbol>
+  <symbol id="critical-check" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><text x="68" y="108" class="label">READ BEYOND THE ABSTRACT</text>
+    <rect x="70" y="143" width="500" height="230" rx="12" class="sheet"/>
+    <path d="M102 182L110 190 125 174M102 231L110 239 125 223M102 280L110 288 125 272M102 329L110 337 125 321" class="line"/>
+    <text x="150" y="190" class="label">Population and setting</text><text x="150" y="239" class="label">Comparison and design</text><text x="150" y="288" class="label">Outcomes and uncertainty</text><text x="150" y="337" class="label">Limits and applicability</text>
+  </symbol>
+  <symbol id="evidence-notes" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><text x="68" y="108" class="label">SOURCE → NOTE → CLAIM</text>
+    <rect x="68" y="145" width="150" height="175" rx="11" class="sheet"/><rect x="245" y="145" width="150" height="175" rx="11" class="sheet"/><rect x="422" y="145" width="150" height="175" rx="11" class="sheet"/>
+    <text x="88" y="182" class="label">SOURCE</text><text x="265" y="182" class="label">NOTE</text><text x="442" y="182" class="label">CLAIM</text>
+    <path d="M90 208H190M90 235H175M267 208H367M267 235H350M444 208H544M444 235H530" class="thin"/>
+    <path d="M220 235H241M398 235H418" class="line"/><text x="68" y="370" class="text">Record where the evidence came from.</text>
+  </symbol>
+  <symbol id="abstract-map" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><rect x="94" y="87" width="452" height="316" rx="10" class="sheet"/><text x="120" y="126" class="label">ABSTRACT · CHECK THE JOURNAL FORMAT</text>
+    <rect x="120" y="148" width="400" height="42" rx="8" class="mint"/><rect x="120" y="202" width="400" height="42" rx="8" class="ground"/><rect x="120" y="256" width="400" height="42" rx="8" class="mint"/><rect x="120" y="310" width="400" height="42" rx="8" class="ground"/>
+    <text x="140" y="175" class="text">Question / background</text><text x="140" y="229" class="text">Actual study design</text><text x="140" y="283" class="text">Key verified result</text><text x="140" y="337" class="text">Proportionate conclusion</text>
+  </symbol>
+  <symbol id="edit-diff" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><text x="68" y="108" class="label">CHECK THE MEANING OF AN EDIT</text>
+    <rect x="70" y="140" width="500" height="96" rx="11" class="sheet"/><text x="92" y="170" class="tiny">AUTHOR-WRITTEN · FICTIONAL</text><text x="92" y="201" class="text">Means: AWD 4.25 vs continuous 4.00 t/ha</text>
+    <rect x="70" y="252" width="500" height="96" rx="11" class="sheet"/><text x="92" y="282" class="tiny">UNSUPPORTED REVISION</text><text x="92" y="313" class="text">“AWD significantly increased yield.”</text>
+    <text x="70" y="392" class="label">Added significance and causality → reject</text>
+  </symbol>
+  <symbol id="disclosure-map" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><text x="68" y="108" class="label">AI USE: RECORD THE FACTS</text>
+    <rect x="70" y="140" width="500" height="67" rx="10" class="sheet"/><rect x="70" y="222" width="500" height="67" rx="10" class="sheet"/><rect x="70" y="304" width="500" height="67" rx="10" class="sheet"/>
+    <text x="94" y="181" class="label">01 · TOOL AND VERSION</text><text x="94" y="263" class="label">02 · SPECIFIC TASK</text><text x="94" y="345" class="label">03 · HUMAN REVIEW</text><text x="70" y="409" class="tiny">DISCLOSE ONLY WHAT ACTUALLY HAPPENED</text>
+  </symbol>
+  <symbol id="audience-map" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><text x="68" y="108" class="label">SAME EVIDENCE · DIFFERENT AUDIENCE</text>
+    <circle cx="320" cy="235" r="57" class="mint"/><text x="320" y="241" text-anchor="middle" class="label">EVIDENCE</text>
+    <rect x="70" y="150" width="145" height="55" rx="10" class="sheet"/><rect x="425" y="150" width="145" height="55" rx="10" class="sheet"/><rect x="220" y="332" width="200" height="55" rx="10" class="sheet"/>
+    <text x="142" y="184" text-anchor="middle" class="text">Researchers</text><text x="498" y="184" text-anchor="middle" class="text">Students</text><text x="320" y="366" text-anchor="middle" class="text">Public audience</text>
+    <path d="M215 179L270 206M425 179L371 206M320 294V326" class="line"/>
+  </symbol>
+  <symbol id="poster-distances" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><text x="68" y="108" class="label">THREE VIEWING DISTANCES</text>
+    <rect x="70" y="143" width="500" height="68" rx="10" class="sheet"/><rect x="70" y="227" width="500" height="68" rx="10" class="sheet"/><rect x="70" y="311" width="500" height="68" rx="10" class="sheet"/>
+    <text x="96" y="185" class="label">FAR</text><text x="225" y="185" class="text">Title and takeaway</text><text x="96" y="269" class="label">MID</text><text x="225" y="269" class="text">Headings and main figure</text><text x="96" y="353" class="label">NEAR</text><text x="225" y="353" class="text">Methods, sources, limitations</text>
+  </symbol>
+  <symbol id="storyboard" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><text x="68" y="108" class="label">STORYBOARD BEFORE SLIDES</text>
+    <rect x="70" y="142" width="225" height="91" rx="10" class="sheet"/><rect x="345" y="142" width="225" height="91" rx="10" class="sheet"/><rect x="70" y="251" width="225" height="91" rx="10" class="sheet"/><rect x="345" y="251" width="225" height="91" rx="10" class="sheet"/>
+    <text x="92" y="180" class="label">01 · QUESTION</text><text x="367" y="180" class="label">02 · CONTEXT</text><text x="92" y="289" class="label">03 · EVIDENCE</text><text x="367" y="289" class="label">04 · LIMITS</text><text x="70" y="390" class="text">One evidence-backed message per slide.</text>
+  </symbol>
+  <symbol id="chart-critique" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><text x="68" y="108" class="label">CHECK BEFORE SHOWING A GRAPH</text>
+    <rect x="68" y="142" width="235" height="195" rx="10" class="sheet"/><rect x="337" y="142" width="235" height="195" rx="10" class="sheet"/>
+    <text x="90" y="176" class="tiny">MISSING CONTEXT</text><path d="M105 295V205M105 295H266" class="thin"/><path d="M155 285V245M220 285V225" stroke="#a69b95" stroke-width="22"/>
+    <text x="359" y="176" class="tiny">ADD THE CONTEXT</text><text x="378" y="205" class="tiny">Yield (t/ha)</text><path d="M374 295V215M374 295H535" class="line"/><path d="M422 295V255M485 295V235" stroke="#6a9679" stroke-width="22"/><text x="370" y="316" class="tiny">0</text><text x="416" y="316" class="tiny">A</text><text x="479" y="316" class="tiny">B</text>
+    <text x="68" y="380" class="text">Illustration only; not a plot of study data.</text><text x="68" y="404" class="tiny">ADD LABELS, UNITS, SOURCE AND LIMITATIONS</text>
+  </symbol>
+  <symbol id="chart-options" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><text x="68" y="108" class="label">MATCH THE VISUAL TO THE DATA</text>
+    <rect x="70" y="143" width="145" height="165" rx="10" class="sheet"/><rect x="247" y="143" width="145" height="165" rx="10" class="sheet"/><rect x="424" y="143" width="145" height="165" rx="10" class="sheet"/>
+    <text x="90" y="180" class="label">TABLE</text><path d="M90 204H195M90 231H195M90 258H195M140 193V278" class="thin"/>
+    <text x="267" y="180" class="label">DOTS</text><path d="M268 270H370" class="thin"/><circle cx="280" cy="247" r="6" class="green"/><circle cx="310" cy="247" r="6" class="green"/><circle cx="345" cy="247" r="6" class="orange"/>
+    <text x="444" y="180" class="label">TIME</text><path d="M444 270H545M444 270V205" class="thin"/><path d="M451 258L480 240 510 248 540 218" class="line"/>
+    <text x="70" y="356" class="text">Time plots require actual time measurements.</text><text x="70" y="385" class="tiny">SCHEMATIC THUMBNAILS · NOT STUDY DATA</text>
+  </symbol>
+  <symbol id="manual-explanation" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><text x="68" y="108" class="label">BUILD AN EXPLANATION</text>
+    <rect x="68" y="135" width="504" height="54" rx="9" class="sheet"/><rect x="68" y="201" width="504" height="54" rx="9" class="sheet"/><rect x="68" y="267" width="504" height="54" rx="9" class="sheet"/><rect x="68" y="333" width="504" height="54" rx="9" class="sheet"/>
+    <text x="88" y="169" class="label">01 · SEARCH</text><text x="260" y="169" class="text">Choose terms and sources</text>
+    <text x="88" y="235" class="label">02 · READ</text><text x="260" y="235" class="text">Understand useful material</text>
+    <text x="88" y="301" class="label">03 · COMPARE</text><text x="260" y="301" class="text">Connect ideas and evidence</text>
+    <text x="88" y="367" class="label">04 · WRITE</text><text x="260" y="367" class="text">Explain and cite sources</text>
+  </symbol>
+  <symbol id="manual-research" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><text x="68" y="108" class="label">FIND AND COMPARE EVIDENCE</text>
+    <rect x="68" y="135" width="504" height="54" rx="9" class="sheet"/><rect x="68" y="201" width="504" height="54" rx="9" class="sheet"/><rect x="68" y="267" width="504" height="54" rx="9" class="sheet"/><rect x="68" y="333" width="504" height="54" rx="9" class="sheet"/>
+    <text x="88" y="169" class="label">01 · QUERY</text><text x="260" y="169" class="text">List and test search terms</text>
+    <text x="88" y="235" class="label">02 · SCREEN</text><text x="260" y="235" class="text">Select relevant records</text>
+    <text x="88" y="301" class="label">03 · READ</text><text x="260" y="301" class="text">Inspect full papers</text>
+    <text x="88" y="367" class="label">04 · COMPARE</text><text x="260" y="367" class="text">Record findings and limits</text>
+  </symbol>
+  <symbol id="manual-writing" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><text x="68" y="108" class="label">TURN NOTES INTO A MANUSCRIPT</text>
+    <rect x="68" y="135" width="504" height="54" rx="9" class="sheet"/><rect x="68" y="201" width="504" height="54" rx="9" class="sheet"/><rect x="68" y="267" width="504" height="54" rx="9" class="sheet"/><rect x="68" y="333" width="504" height="54" rx="9" class="sheet"/>
+    <text x="88" y="169" class="label">01 · CHECK</text><text x="260" y="169" class="text">Review data and calculations</text>
+    <text x="88" y="235" class="label">02 · PLAN</text><text x="260" y="235" class="text">Match claims to evidence</text>
+    <text x="88" y="301" class="label">03 · DRAFT</text><text x="260" y="301" class="text">Write the paragraph</text>
+    <text x="88" y="367" class="label">04 · REVISE</text><text x="260" y="367" class="text">Check and seek feedback</text>
+  </symbol>
+  <symbol id="manual-presentation" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><text x="68" y="108" class="label">BUILD A RESEARCH STORY</text>
+    <rect x="68" y="135" width="504" height="54" rx="9" class="sheet"/><rect x="68" y="201" width="504" height="54" rx="9" class="sheet"/><rect x="68" y="267" width="504" height="54" rx="9" class="sheet"/><rect x="68" y="333" width="504" height="54" rx="9" class="sheet"/>
+    <text x="88" y="169" class="label">01 · MESSAGE</text><text x="270" y="169" class="text">Choose a key takeaway</text>
+    <text x="88" y="235" class="label">02 · SKETCH</text><text x="270" y="235" class="text">Plan the reading path</text>
+    <text x="88" y="301" class="label">03 · BUILD</text><text x="270" y="301" class="text">Make and label visuals</text>
+    <text x="88" y="367" class="label">04 · REVIEW</text><text x="270" y="367" class="text">Check, adjust, rehearse</text>
+  </symbol>
+  <symbol id="image-license" viewBox="0 0 640 480">
+    <rect x="30" y="50" width="580" height="380" rx="24" class="ground"/><text x="68" y="108" class="label">BEFORE REUSING AN IMAGE</text>
+    <rect x="70" y="145" width="220" height="90" rx="11" class="sheet"/><rect x="340" y="145" width="220" height="90" rx="11" class="sheet"/><rect x="70" y="258" width="220" height="90" rx="11" class="sheet"/><rect x="340" y="258" width="220" height="90" rx="11" class="sheet"/>
+    <text x="92" y="183" class="label">SOURCE</text><text x="92" y="208" class="text">Who created it?</text><text x="362" y="183" class="label">LICENSE</text><text x="362" y="208" class="text">Is reuse allowed?</text><text x="92" y="296" class="label">CREDIT</text><text x="92" y="321" class="text">How to attribute?</text><text x="362" y="296" class="label">POLICY</text><text x="362" y="321" class="text">Venue rules?</text>
+  </symbol>
+</svg>

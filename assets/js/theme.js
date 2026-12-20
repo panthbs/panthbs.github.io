@@ -14,7 +14,7 @@
      * Initialize theme on page load
      */
     function initTheme() {
-        const savedTheme = localStorage.getItem(THEME_KEY) || THEME_DARK;
+        const savedTheme = localStorage.getItem(THEME_KEY) || THEME_LIGHT;
         applyTheme(savedTheme);
         updateThemeButton(savedTheme);
     }
@@ -44,7 +44,7 @@
      * Toggle between light and dark themes
      */
     function toggleTheme() {
-        const currentTheme = document.documentElement.getAttribute('data-theme') || THEME_DARK;
+        const currentTheme = document.documentElement.getAttribute('data-theme') || THEME_LIGHT;
         const newTheme = currentTheme === THEME_LIGHT ? THEME_DARK : THEME_LIGHT;
         applyTheme(newTheme);
         updateThemeButton(newTheme);

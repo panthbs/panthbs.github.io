@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
     
-    <link rel="stylesheet" href="../assets/css/theme.css">
+    <link rel="stylesheet" href="../assets/css/theme.css?v=5">
     <style>
         /* Universal font rule */
         *, button, input, select, textarea {
@@ -232,10 +232,234 @@
 
         /* Utilities */
         .hidden { display: none; }
+
+        /* Credential hall of fame */
+        :root {
+            --hall-gold: #a47b31;
+            --hall-surface: #fbf5e7;
+        }
+
+        [data-theme="dark"] {
+            --hall-gold: #d6bd7c;
+            --hall-surface: #302d24;
+        }
+
+        body {
+            padding-top: 0;
+            background: var(--bg-color);
+        }
+
+        header {
+            position: static;
+            width: min(100%, 1080px);
+            margin: 0 auto;
+            padding: 28px 28px 22px;
+            background: transparent;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .controls {
+            width: min(100% - 48px, 1024px);
+            margin: 52px auto 28px;
+            text-align: left;
+        }
+
+        .controls h1 {
+            margin: 0 0 24px;
+            color: var(--text-main);
+            font-size: clamp(2.2rem, 5vw, 3.6rem);
+            font-weight: 400;
+            letter-spacing: -0.04em;
+            text-align: left;
+        }
+
+        .btn-group { display: flex; gap: 8px; flex-wrap: wrap; }
+        .btn-group button,
+        .timeline-grouping button {
+            border: 1px solid var(--border);
+            border-radius: 999px !important;
+            background: transparent;
+            color: var(--text-muted);
+            font-weight: 600;
+        }
+
+        .btn-group button:hover,
+        .timeline-grouping button:hover { border-color: var(--accent); background: var(--card-bg); }
+
+        .btn-group button.active,
+        .timeline-grouping button.active {
+            border-color: var(--accent);
+            background: var(--accent);
+            color: #fff;
+        }
+
+        [data-theme="dark"] .btn-group button.active,
+        [data-theme="dark"] .timeline-grouping button.active { color: #202321; }
+
+        .showcase {
+            width: min(100% - 48px, 1024px);
+            margin: 0 auto 38px;
+        }
+
+        .showcase-heading {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 16px;
+            margin-bottom: 14px;
+        }
+
+        .showcase-heading h2 { margin: 0; font-size: 1.35rem; font-weight: 400; }
+        .showcase-heading p { margin: 0; color: var(--text-muted); font-size: 0.9rem; }
+
+        .showcase-stage {
+            display: grid;
+            grid-template-columns: minmax(160px, 0.8fr) minmax(0, 1.2fr);
+            align-items: center;
+            gap: 32px;
+            min-height: 270px;
+            padding: 32px clamp(24px, 5vw, 64px);
+            border: 1px solid var(--hall-gold);
+            background: var(--hall-surface);
+            box-shadow: 0 8px 26px rgba(164, 123, 49, 0.1);
+            overflow: hidden;
+            position: relative;
+        }
+
+        .showcase-stage.showcase-outgoing {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            box-shadow: none;
+        }
+
+        .showcase-art { display: grid; place-items: center; }
+        .showcase-art img { width: min(100%, 190px); height: 190px; object-fit: contain; }
+        .showcase-kicker {
+            margin: 0 0 12px;
+            color: var(--hall-gold);
+            font-size: 0.75rem;
+            font-weight: bold;
+            letter-spacing: 0.13em;
+            text-transform: uppercase;
+        }
+        .showcase-copy h3 { margin: 0 0 12px; font-size: clamp(1.5rem, 3vw, 2.2rem); font-weight: 400; line-height: 1.15; }
+        .showcase-meta { margin: 0 0 20px; color: var(--text-muted); }
+        .showcase-link { color: var(--text-main); text-underline-offset: 4px; }
+        .showcase-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+        .category-filters.active {
+            width: min(100% - 48px, 1024px);
+            margin: 0 auto 26px;
+            justify-content: flex-start;
+        }
+
+        .filter-btn {
+            border: 1px solid var(--border);
+            border-radius: 999px;
+        }
+
+        .view-trophy {
+            width: min(100% - 48px, 1024px);
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 18px;
+            margin: 0 auto 64px;
+        }
+
+        .view-trophy .card.credential-card {
+            position: relative;
+            display: flex;
+            min-height: 270px;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            padding: 26px 18px 20px;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            background: var(--card-bg);
+            color: var(--text-main);
+            text-decoration: none;
+            box-shadow: 0 4px 14px rgba(34, 32, 27, 0.05);
+            transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+        }
+
+        .view-trophy .card.credential-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--accent);
+            box-shadow: 0 12px 26px rgba(34, 32, 27, 0.12);
+        }
+
+        .view-trophy .card.credential-card.tier-major-cert {
+            border: 1px solid var(--hall-gold);
+            background: var(--hall-surface);
+            box-shadow: 0 8px 22px rgba(164, 123, 49, 0.13);
+        }
+
+        .view-trophy .card.credential-card.tier-major-cert::before {
+            position: absolute;
+            top: 10px;
+            right: 14px;
+            color: var(--hall-gold);
+            content: "✦";
+            font-size: 1.15rem;
+        }
+
+        .view-trophy .card.credential-card img {
+            width: 88px;
+            height: 88px;
+            margin: 4px 0 14px;
+            object-fit: contain;
+        }
+
+        .view-trophy .card.credential-card.tier-major-cert img {
+            width: 112px;
+            height: 112px;
+        }
+
+        .view-trophy .card.credential-card h3 {
+            margin: 0 0 8px;
+            color: var(--text-main);
+            font-size: 1.02rem;
+            line-height: 1.35;
+        }
+
+        .view-trophy .card.credential-card .meta { color: var(--text-muted); }
+        .credential-date { margin-top: 8px; color: var(--text-muted); font-size: 0.8rem; }
+
+        .view-trophy .card.credential-card .tag {
+            margin-top: auto;
+            border: 1px solid var(--border);
+            background: transparent;
+            color: var(--text-muted);
+            letter-spacing: 0.04em;
+        }
+
+        .view-trophy .card.credential-card .tag.major-cert {
+            border-color: var(--hall-gold);
+            color: var(--hall-gold);
+        }
+
+        @media (max-width: 760px) {
+            header {
+                flex-direction: column;
+                align-items: stretch;
+                padding: 20px 18px;
+            }
+
+            .header-right { width: 100%; align-items: flex-start; }
+            .controls { width: calc(100% - 36px); margin-top: 36px; }
+            .category-filters.active,
+            .view-trophy,
+            .showcase { width: calc(100% - 36px); }
+            .showcase-heading { align-items: flex-start; flex-direction: column; gap: 4px; }
+            .showcase-stage { grid-template-columns: 1fr; gap: 18px; padding: 28px 24px; }
+            .showcase-art img { height: 140px; width: 140px; }
+            .view-trophy { grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); }
+        }
     </style>
 </head>
 <body>
-    <header>
+    <header class="site-header">
       <div class="brand">
         <img src="../assets/images/profile_2025.JPG" alt="Panthakan Seenam Boonsuriyatham" class="avatar">
         <div>
@@ -262,29 +486,29 @@
                 <path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zM7.369 4.378c.525 0 .947.431.947.947s-.422.947-.947.947a.95.95 0 0 1-.947-.947c0-.525.422-.947.947-.947zm-.722 3.038h1.444v10.041H6.647V7.416zm3.562 0h3.9c3.712 0 5.344 2.653 5.344 5.025 0 2.578-2.016 5.016-5.325 5.016h-3.919V7.416zm1.444 1.303v7.444h2.297c2.359 0 3.881-1.303 3.881-3.722 0-2.131-1.481-3.722-3.881-3.722h-2.297z"/>
               </svg>
             </a>
+            <a href="mailto:panthakan@fusionsol.com" aria-label="Contact Me">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                <path d="m3 7 9 6 9-6"/>
+              </svg>
+            </a>
           </span>
-          <a class="btn" href="mailto:panthakan@fusionsol.com">Contact Me</a>
-          <button class="theme-toggle" id="theme-btn" aria-label="Switch to dark mode">🌙</button>
         </div>
-        <nav aria-label="Primary">
-          <a href="../">Home</a>
-          <span class="separator">|</span>
-          <a href="../projects/">Projects</a>
-          <span class="separator">|</span>
-          <a href="./">Certifications</a>
-          <span class="separator">|</span>
-          <a href="../education/">Education</a>
-          <span class="separator">|</span>
-          <a href="../cv/">CV</a>
-        </nav>
       </div>
     </header>
+    <nav class="site-section-nav" aria-label="Primary">
+      <a href="../">Home</a>
+      <a href="../projects/">Work</a>
+      <a href="../education/">Education</a>
+      <a href="../certifications/">Certifications</a>
+      <a href="../talks/">Talks</a>
+    </nav>
 
     <div class="controls">
         
         <h1>Credentials & Certifications</h1>
         <div class="btn-group">
-            <button onclick="switchView('trophy')" id="btn-trophy" class="active">Trophy Case</button>
+            <button onclick="switchView('trophy')" id="btn-trophy" class="active">Hall of Fame</button>
             <button onclick="switchView('analytics')" id="btn-analytics">Analytics</button>
             <button onclick="switchView('timeline')" id="btn-timeline">Timeline</button>
         </div>
@@ -294,6 +518,22 @@
         </div>
     </div>
     
+    <section class="showcase" id="showcase" aria-labelledby="showcase-title" aria-roledescription="carousel" hidden>
+        <div class="showcase-heading">
+            <h2 id="showcase-title">The Hall of Fame</h2>
+            <p>A closer look at selected major certifications</p>
+        </div>
+        <div class="showcase-stage" aria-live="polite" aria-atomic="true">
+            <div class="showcase-art"><img id="showcase-image" alt=""></div>
+            <div class="showcase-copy">
+                <p class="showcase-kicker">✦ Featured credential</p>
+                <h3 id="showcase-credential-title"></h3>
+                <p class="showcase-meta" id="showcase-meta"></p>
+                <a class="showcase-link" id="showcase-link" target="_blank" rel="noopener">View credential ↗</a>
+            </div>
+        </div>
+    </section>
+
     <div class="category-filters" id="category-filters">
         <button class="filter-btn all active" onclick="filterTrophy('all')">
             All <span class="count" id="count-all">0</span>
@@ -331,6 +571,7 @@
         .then(response => response.json())
         .then(data => {
             certificates = data;
+            initializeShowcase();
             switchView('trophy'); // Initialize after data loads
         })
         .catch(error => {
@@ -340,6 +581,112 @@
         });
 
     const container = document.getElementById('container');
+
+    let showcaseCerts = [];
+    let showcaseIndex = 0;
+    let showcaseTimer = null;
+    let showcaseOutgoing = null;
+    const showcase = document.getElementById('showcase');
+    const showcaseStage = document.querySelector('.showcase-stage');
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let showcaseHovered = false;
+    let showcaseFocused = false;
+
+    function initializeShowcase() {
+        showcaseCerts = certificates.filter(cert => cert.tier === 'major-cert')
+            .sort((a, b) => b.date.localeCompare(a.date));
+        if (!showcaseCerts.length) return;
+        updateShowcase();
+    }
+
+    function syncShowcasePlayback() {
+        clearInterval(showcaseTimer);
+        showcaseTimer = null;
+        const shouldPlay = !reducedMotion.matches && !showcaseHovered && !showcaseFocused && !showcase.hidden
+            && !document.hidden && showcaseCerts.length > 1;
+        showcaseStage.setAttribute('aria-live', shouldPlay ? 'off' : 'polite');
+        if (shouldPlay) showcaseTimer = setInterval(() => moveShowcase(1), 1000);
+    }
+
+    function clearShowcaseTransition() {
+        if (showcaseOutgoing) {
+            showcaseOutgoing.getAnimations().forEach(animation => animation.cancel());
+            showcaseOutgoing.remove();
+            showcaseOutgoing = null;
+        }
+        showcaseStage.querySelectorAll('.showcase-art, .showcase-copy').forEach(element => {
+            element.getAnimations().forEach(animation => animation.cancel());
+        });
+    }
+
+    function moveShowcase(direction) {
+        if (showcaseCerts.length < 2) return;
+        clearShowcaseTransition();
+        if (!reducedMotion.matches) {
+            showcaseOutgoing = showcaseStage.cloneNode(true);
+            showcaseOutgoing.classList.add('showcase-outgoing');
+            showcaseOutgoing.removeAttribute('aria-live');
+            showcaseOutgoing.setAttribute('aria-hidden', 'true');
+            showcaseOutgoing.setAttribute('inert', '');
+            showcaseOutgoing.querySelectorAll('[id]').forEach(element => element.removeAttribute('id'));
+            showcaseStage.appendChild(showcaseOutgoing);
+        }
+        showcaseIndex = (showcaseIndex + direction + showcaseCerts.length) % showcaseCerts.length;
+        updateShowcase();
+        if (!reducedMotion.matches) {
+            const previous = showcaseOutgoing;
+            const slide = previous.animate(
+                [{ transform: 'translateX(0)' }, { transform: `translateX(${-direction * 100}%)` }],
+                { duration: 600, easing: 'cubic-bezier(0.45, 0, 0.55, 1)' }
+            );
+            slide.onfinish = () => {
+                previous.remove();
+                if (showcaseOutgoing === previous) showcaseOutgoing = null;
+            };
+            const distance = showcaseStage.clientWidth;
+            showcaseStage.querySelectorAll(':scope > .showcase-art, :scope > .showcase-copy').forEach(element => {
+                element.animate(
+                    [{ transform: `translateX(${direction * distance}px)` }, { transform: 'translateX(0)' }],
+                    { duration: 600, easing: 'cubic-bezier(0.45, 0, 0.55, 1)' }
+                );
+            });
+        }
+    }
+
+    function updateShowcase() {
+        const cert = showcaseCerts[showcaseIndex];
+        const date = cert.date
+            ? new Date(cert.date + 'T00:00:00').toLocaleDateString(undefined, { month: 'long', year: 'numeric' })
+            : '';
+        document.getElementById('showcase-image').src = cert.image;
+        document.getElementById('showcase-credential-title').textContent = cert.title;
+        document.getElementById('showcase-meta').textContent = [cert.issuer, date].filter(Boolean).join(' · ');
+        document.getElementById('showcase-link').href = cert.link;
+    }
+
+    showcase.addEventListener('pointerenter', () => {
+        showcaseHovered = true;
+        syncShowcasePlayback();
+    });
+    showcase.addEventListener('pointerleave', () => {
+        showcaseHovered = false;
+        syncShowcasePlayback();
+    });
+    showcase.addEventListener('focusin', () => {
+        showcaseFocused = true;
+        syncShowcasePlayback();
+    });
+    showcase.addEventListener('focusout', event => {
+        showcaseFocused = showcase.contains(event.relatedTarget);
+        syncShowcasePlayback();
+    });
+    document.addEventListener('visibilitychange', syncShowcasePlayback);
+    reducedMotion.addEventListener('change', event => {
+        if (event.matches) {
+            clearShowcaseTransition();
+        }
+        syncShowcasePlayback();
+    });
 
     // --- 2. RENDER FUNCTIONS ---
 
@@ -358,12 +705,17 @@
         document.getElementById('count-skill').textContent = tierCounts['skill'];
         
         // Filter certificates
-        const filteredCerts = currentFilter === 'all' 
+        const filteredCerts = currentFilter === 'all'
             ? certificates 
             : certificates.filter(c => c.tier === currentFilter);
+        const tierOrder = { 'major-cert': 0, 'minor-cert': 1, 'course': 2, 'training': 3, 'skill': 4 };
+        const featuredCerts = filteredCerts.slice().sort((a, b) => {
+            const tierDifference = (tierOrder[a.tier] ?? 5) - (tierOrder[b.tier] ?? 5);
+            return tierDifference || b.date.localeCompare(a.date);
+        });
         
         container.className = 'view-trophy';
-        container.innerHTML = filteredCerts.map(cert => {
+        container.innerHTML = featuredCerts.map(cert => {
             const tierLabel = {
                 'major-cert': 'MAJOR CERTIFICATION',
                 'minor-cert': 'MINOR CERTIFICATION',
@@ -372,11 +724,16 @@
                 'skill': 'SKILL BADGE'
             }[cert.tier] || cert.tier.toUpperCase();
             
+            const credentialDate = cert.date
+                ? new Date(cert.date + 'T00:00:00').toLocaleDateString(undefined, { month: 'short', year: 'numeric' })
+                : '';
+
             return `
-                <a href="${cert.link}" target="_blank" class="card">
+                <a href="${cert.link}" target="_blank" rel="noopener" class="card credential-card tier-${cert.tier}">
                     <img src="${cert.image}" alt="${cert.title}">
                     <h3>${cert.title}</h3>
                     <div class="meta">${cert.issuer}</div>
+                    ${credentialDate ? `<time class="credential-date" datetime="${cert.date}">${credentialDate}</time>` : ''}
                     <span class="tag ${cert.tier}">${tierLabel}</span>
                 </a>
             `;
@@ -1001,6 +1358,8 @@
             
         // Show/hide category filters
         const filters = document.getElementById('category-filters');
+        document.getElementById('showcase').hidden = viewName !== 'trophy' || !showcaseCerts.length;
+        syncShowcasePlayback();
         if (viewName === 'trophy') {
             filters.classList.add('active');
             currentFilter = 'all'; // Reset filter
@@ -1031,6 +1390,8 @@
         // Show/hide category filters
         const filters = document.getElementById('category-filters');
         filters.classList.add('active');
+        document.getElementById('showcase').hidden = !showcaseCerts.length;
+        syncShowcasePlayback();
         
         // Update filter buttons to match selected category
         document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));

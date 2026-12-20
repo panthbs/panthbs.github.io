@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
     
-    <link rel="stylesheet" href="../assets/css/theme.css">
+    <link rel="stylesheet" href="../assets/css/theme.css?v=5">
     <style>
         /* Header styles from main page */
         body {
@@ -213,10 +213,194 @@
                 grid-template-columns: 1fr;
             }
         }
+
+        /* Editorial case-study layout */
+        body {
+            padding-top: 0;
+            background: var(--bg-color);
+            line-height: 1.7;
+        }
+
+        header {
+            position: static;
+            width: min(100%, 1080px);
+            margin: 0 auto;
+            padding: 28px 28px 22px;
+            background: transparent;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .project-container {
+            max-width: 1080px;
+            padding: 42px 28px 72px;
+        }
+
+        .project-header {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 220px;
+            grid-template-rows: auto auto auto auto;
+            column-gap: 48px;
+            align-items: center;
+            margin-bottom: 28px;
+            text-align: left;
+        }
+
+        .project-icon {
+            grid-column: 2;
+            grid-row: 1 / span 4;
+            justify-self: center;
+            margin: 0;
+        }
+
+        .project-icon img {
+            max-width: 170px;
+            height: auto;
+        }
+
+        .project-header h1 {
+            grid-column: 1;
+            grid-row: 1;
+            margin: 0 0 12px;
+            font-size: clamp(2.5rem, 5vw, 4.2rem);
+            font-weight: 400;
+            letter-spacing: -0.04em;
+            line-height: 1.05;
+        }
+
+        .project-subtitle {
+            grid-column: 1;
+            grid-row: 2;
+            max-width: 62ch;
+            margin: 0 0 20px;
+            font-size: 1.15rem;
+        }
+
+        .award-badge {
+            grid-column: 1;
+            grid-row: 3;
+            justify-self: start;
+            margin: 0 0 18px;
+            padding: 9px 14px;
+            border: 1px solid #c5a45e;
+            border-radius: 3px;
+            background: #f5edd9;
+            color: #4a3b22;
+            font-size: 0.95rem;
+        }
+
+        .tags-container {
+            grid-column: 1;
+            grid-row: 4;
+            justify-content: flex-start;
+            margin: 0;
+        }
+
+        .tags-container .tag {
+            border: 1px solid var(--border);
+            border-radius: 999px;
+            background: transparent;
+            color: var(--text-muted);
+            font-size: 0.8rem;
+        }
+
+        [data-theme="dark"] .tags-container .tag {
+            color: var(--text-muted);
+        }
+
+        .case-study-nav {
+            position: sticky;
+            top: 64px;
+            z-index: 20;
+            display: flex;
+            gap: clamp(14px, 3vw, 30px);
+            overflow-x: auto;
+            padding: 13px 0;
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+            background: color-mix(in srgb, var(--bg-color) 94%, transparent);
+            backdrop-filter: blur(12px);
+        }
+
+        .case-study-nav a {
+            color: var(--text-muted);
+            font-size: 0.88rem;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+        .case-study-nav a:hover { color: var(--accent); }
+
+        .section {
+            margin: 0;
+            padding: 32px 0;
+            border: 0;
+            border-bottom: 1px solid var(--border);
+            border-radius: 0;
+            background: transparent;
+            scroll-margin-top: 125px;
+        }
+
+        .section h2 {
+            margin: 0 0 18px;
+            padding: 0;
+            border: 0;
+            color: var(--text-main);
+            font-size: 1.9rem;
+            font-weight: 400;
+            letter-spacing: -0.02em;
+        }
+
+        .section h3 { color: var(--accent); }
+        .section > p, .section > ul, .section > h3, .highlight-box { max-width: 78ch; }
+
+        .highlight-box {
+            border-left-width: 3px;
+            border-radius: 0;
+            background: var(--card-bg);
+        }
+
+        .stats-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+        .stat-item {
+            border-radius: 4px;
+            background: var(--card-bg);
+        }
+
+        .back-link {
+            border: 1px solid var(--accent);
+            border-radius: 3px;
+            background: transparent;
+            color: var(--accent);
+        }
+
+        [data-theme="dark"] .back-link { color: var(--accent); }
+
+        @media (max-width: 760px) {
+            header {
+                flex-direction: column;
+                align-items: stretch;
+                padding: 20px 18px;
+            }
+
+            .header-right { width: 100%; align-items: flex-start; }
+            .project-container { padding: 30px 20px 56px; }
+            .project-header {
+                display: flex;
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 12px;
+            }
+            .project-icon img { max-width: 112px; }
+            .project-header h1 { margin: 0; }
+            .project-subtitle { margin: 0; }
+            .award-badge { margin: 0; }
+            .stats-grid { grid-template-columns: 1fr; }
+            .section { padding: 26px 0; }
+        }
     </style>
 </head>
 <body>
-    <header>
+    <header class="site-header">
       <div class="brand">
         <img src="../assets/images/profile_2025.JPG" alt="Panthakan Seenam Boonsuriyatham" class="avatar">
         <div>
@@ -243,25 +427,25 @@
                 <path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zM7.369 4.378c.525 0 .947.431.947.947s-.422.947-.947.947a.95.95 0 0 1-.947-.947c0-.525.422-.947.947-.947zm-.722 3.038h1.444v10.041H6.647V7.416zm3.562 0h3.9c3.712 0 5.344 2.653 5.344 5.025 0 2.578-2.016 5.016-5.325 5.016h-3.919V7.416zm1.444 1.303v7.444h2.297c2.359 0 3.881-1.303 3.881-3.722 0-2.131-1.481-3.722-3.881-3.722h-2.297z"/>
               </svg>
             </a>
+            <a href="mailto:panthakan@fusionsol.com" aria-label="Contact Me">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                <path d="m3 7 9 6 9-6"/>
+              </svg>
+            </a>
           </span>
-          <a class="btn" href="mailto:panthakan@fusionsol.com">Contact Me</a>
-          <button class="theme-toggle" id="theme-btn" aria-label="Switch to dark mode">🌙</button>
         </div>
-        <nav aria-label="Primary">
-          <a href="../">Home</a>
-          <span class="separator">|</span>
-          <a href="./">Projects</a>
-          <span class="separator">|</span>
-          <a href="../certifications/">Certifications</a>
-          <span class="separator">|</span>
-          <a href="../education/">Education</a>
-          <span class="separator">|</span>
-          <a href="../cv/">CV</a>
-        </nav>
       </div>
     </header>
+    <nav class="site-section-nav" aria-label="Primary">
+      <a href="../">Home</a>
+      <a href="../projects/">Work</a>
+      <a href="../education/">Education</a>
+      <a href="../certifications/">Certifications</a>
+      <a href="../talks/">Talks</a>
+    </nav>
 
-    <div class="project-container">
+    <main class="project-container">
         <!-- Project Header -->
         <div class="project-header">
             <div class="project-icon"><img src="../assets/images/intelligent_agridiagnose.svg" alt="AgriDiagnose Logo" style="width: 200px; height: auto;"></div>
@@ -283,9 +467,17 @@
                 <span class="tag">Agricultural AI</span>
             </div>
         </div>
+        <nav class="case-study-nav" aria-label="Case study sections">
+            <a href="#recognition">Recognition</a>
+            <a href="#overview">Overview</a>
+            <a href="#implementation">Technical approach</a>
+            <a href="#collaboration">Collaboration</a>
+            <a href="#impact">Impact</a>
+            <a href="#future">Next steps</a>
+        </nav>
 
         <!-- Recognition & Awards -->
-        <div class="section">
+        <section class="section" id="recognition">
             <h2>Recognition & Awards</h2>
             <div class="highlight-box">
                 <p><strong>Silver Award Winner (Runner-up) at ASEAN Digital Awards 2026</strong> — Digital Innovation Category, Hanoi, Vietnam (January 15, 2026)</p>
@@ -296,10 +488,10 @@
             <p>
                 Intelligent AgriDiagnose was recognized at the ASEAN Digital Awards 2026 for its innovative approach to agricultural technology and its significant impact on empowering farmers across Southeast Asia. The project demonstrates how AI can be made accessible to underserved communities through familiar platforms.
             </p>
-        </div>
+        </section>
 
         <!-- Project Overview -->
-        <div class="section">
+        <section class="section" id="overview">
             <h2>Project Overview</h2>
             <p>
                 Intelligent AgriDiagnose is a revolutionary AI-powered system that enables farmers to diagnose corn diseases through simple photo uploads via popular messaging platforms—Line, WhatsApp, and Facebook Messenger. The system leverages advanced Deep Learning technology (ResNet architecture) to provide accurate, real-time disease classification without requiring farmers to download any specialized applications.
@@ -324,10 +516,10 @@
                     <span class="stat-label">Disease Diagnosis</span>
                 </div>
             </div>
-        </div>
+        </section>
 
         <!-- Technical Implementation -->
-        <div class="section">
+        <section class="section" id="implementation">
             <h2>Technical Implementation</h2>
             
             <h3>AI Architecture</h3>
@@ -351,10 +543,10 @@
                 <li>Multi-language support for diverse farming communities</li>
                 <li>Secure data handling and privacy protection</li>
             </ul>
-        </div>
+        </section>
 
         <!-- Collaborating Institutions -->
-        <div class="section">
+        <section class="section" id="collaboration">
             <h2>Collaborating Institutions</h2>
             <p>
                 This project represents a successful collaboration between academic research and governmental agricultural expertise:
@@ -367,10 +559,10 @@
             <div class="highlight-box">
                 <p>The partnership ensures that the technology is both scientifically rigorous and practically relevant to Thai farmers' needs.</p>
             </div>
-        </div>
+        </section>
 
         <!-- Impact & Accessibility -->
-        <div class="section">
+        <section class="section" id="impact">
             <h2>Impact & Accessibility</h2>
             
             <h3>Empowering Farmers</h3>
@@ -391,10 +583,10 @@
                 <li><strong>Cost-Effective:</strong> Free diagnosis tool accessible to farmers regardless of economic status</li>
                 <li><strong>Scalability:</strong> Cloud infrastructure enables nationwide and regional deployment</li>
             </ul>
-        </div>
+        </section>
 
         <!-- Future Development -->
-        <div class="section">
+        <section class="section" id="future">
             <h2>Future Development</h2>
             <p>
                 Building on the success at ASEAN Digital Awards 2026, future development plans include:
@@ -409,8 +601,8 @@
             </ul>
             <div class="highlight-box">
                 <p>The ultimate vision is to create a comprehensive AI-powered agricultural support ecosystem accessible to all farmers across Southeast Asia.</p>
-            </div>
-        </div>
+            </section>
+        </main>
 
         <div style="text-align: center;">
             <a href="./" class="back-link">← Back to Projects</a>

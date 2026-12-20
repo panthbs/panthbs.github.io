@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
     
-    <link rel="stylesheet" href="../assets/css/theme.css">
+    <link rel="stylesheet" href="../assets/css/theme.css?v=5">
     <style>
         /* Universal font rule */
         *, button, input, select, textarea {
@@ -174,10 +174,113 @@
                 grid-template-columns: 1fr;
             }
         }
+
+        /* Editorial portfolio listing */
+        body {
+            padding-top: 0;
+            background: var(--bg-color);
+        }
+
+        header {
+            position: static;
+            width: min(100%, 1080px);
+            margin: 0 auto;
+            padding: 28px 28px 22px;
+            border-bottom: 1px solid var(--border);
+            background: transparent;
+        }
+
+        .controls {
+            max-width: 1024px;
+            padding: 48px 28px 64px;
+        }
+
+        .controls h1 {
+            margin: 0 0 14px;
+            font-size: clamp(2.4rem, 5vw, 3.8rem);
+            font-weight: 400;
+            letter-spacing: -0.04em;
+            text-align: left;
+        }
+
+        .intro {
+            max-width: 68ch;
+            margin: 0 0 36px;
+            color: var(--text-muted);
+            font-size: 1.12rem;
+            text-align: left;
+        }
+
+        .projects-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 18px;
+        }
+
+        .project-card {
+            min-height: 270px;
+            padding: 24px;
+            border: 0;
+            border-top: 2px solid var(--accent);
+            border-radius: 0;
+            background: var(--card-bg);
+            box-shadow: none;
+        }
+
+        a.project-card:hover {
+            transform: translateY(-3px);
+            border-color: var(--accent);
+            box-shadow: 0 12px 28px rgba(34, 32, 27, 0.1);
+        }
+
+        .project-icon { margin-bottom: 12px; }
+        .project-icon img { max-width: 100%; height: auto; }
+        .project-category { color: var(--accent); letter-spacing: 0.08em; }
+        .project-title { color: var(--text-main); font-size: 1.35rem; }
+        .project-description { color: var(--text-muted); }
+
+        .project-tag {
+            border: 1px solid var(--border);
+            border-radius: 999px;
+            background: transparent;
+            color: var(--text-muted);
+        }
+
+        .project-award {
+            border: 1px solid #c5a45e;
+            border-radius: 3px;
+            background: #f5edd9;
+            color: #4a3b22;
+        }
+
+        .other-projects {
+            border: 0;
+            border-top: 1px solid var(--border);
+            border-radius: 0;
+            background: transparent;
+        }
+
+        .other-projects h2 { font-weight: 400; }
+        .other-projects-list li { color: var(--text-muted); }
+
+        @media (max-width: 1100px) {
+            body { padding-top: 0; }
+            header {
+                flex-direction: column;
+                align-items: stretch;
+                padding: 20px 18px;
+            }
+            .header-right { width: 100%; align-items: flex-start; }
+        }
+
+        @media (max-width: 680px) {
+            .controls { padding: 32px 18px 48px; }
+            .projects-grid { grid-template-columns: 1fr; }
+            .project-card { min-height: 0; }
+        }
     </style>
 </head>
 <body>
-    <header>
+    <header class="site-header">
       <div class="brand">
         <img src="../assets/images/profile_2025.JPG" alt="Panthakan Seenam Boonsuriyatham" class="avatar">
         <div>
@@ -204,23 +307,23 @@
                 <path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zM7.369 4.378c.525 0 .947.431.947.947s-.422.947-.947.947a.95.95 0 0 1-.947-.947c0-.525.422-.947.947-.947zm-.722 3.038h1.444v10.041H6.647V7.416zm3.562 0h3.9c3.712 0 5.344 2.653 5.344 5.025 0 2.578-2.016 5.016-5.325 5.016h-3.919V7.416zm1.444 1.303v7.444h2.297c2.359 0 3.881-1.303 3.881-3.722 0-2.131-1.481-3.722-3.881-3.722h-2.297z"/>
               </svg>
             </a>
+            <a href="mailto:panthakan@fusionsol.com" aria-label="Contact Me">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                <path d="m3 7 9 6 9-6"/>
+              </svg>
+            </a>
           </span>
-          <a class="btn" href="mailto:panthakan@fusionsol.com">Contact Me</a>
-          <button class="theme-toggle" id="theme-btn" aria-label="Switch to dark mode">🌙</button>
         </div>
-        <nav aria-label="Primary">
-          <a href="../">Home</a>
-          <span class="separator">|</span>
-          <a href="./">Projects</a>
-          <span class="separator">|</span>
-          <a href="../certifications/">Certifications</a>
-          <span class="separator">|</span>
-          <a href="../education/">Education</a>
-          <span class="separator">|</span>
-          <a href="../cv/">CV</a>
-        </nav>
       </div>
     </header>
+    <nav class="site-section-nav" aria-label="Primary">
+      <a href="../">Home</a>
+      <a href="../projects/">Work</a>
+      <a href="../education/">Education</a>
+      <a href="../certifications/">Certifications</a>
+      <a href="../talks/">Talks</a>
+    </nav>
 
     <div class="controls">
         <h1>Selected Projects</h1>

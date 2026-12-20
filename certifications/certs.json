@@ -1,6 +1,7 @@
 [
   {
     "title": "Claude Certified Architect - Foundations",
+    "shortTitle": "CCAR-F",
     "issuer": "Anthropic",
     "date": "2026-12-18",
     "tier": "major-cert",
@@ -9,6 +10,7 @@
   },
   {
     "title": "Frontier Transformation Engineer",
+    "shortTitle": "FTE",
     "issuer": "Microsoft",
     "date": "2026-10-22",
     "tier": "major-cert",
@@ -17,6 +19,7 @@
   },
   {
     "title": "Microsoft Fabric : Fabric IQ+ Data Agents - Proficient",
+    "shortTitle": "Fabric IQ+",
     "issuer": "Microsoft",
     "date": "2026-10-15",
     "tier": "minor-cert",
@@ -25,6 +28,7 @@
   },
   {
     "title": "Microsoft Certified: Agentic AI Business Solutions Architect",
+    "shortTitle": "AB-100",
     "issuer": "Microsoft",
     "date": "2026-09-10",
     "tier": "major-cert",
@@ -49,6 +53,7 @@
   },
   {
     "title": "Github Copilot",
+    "shortTitle": "GH-300",
     "issuer": "Microsoft",
     "date": "2026-08-10",
     "tier": "minor-cert",
@@ -65,6 +70,7 @@
   },
   {
     "title": "Microsoft Certified: SQL AI Developer Associate",
+    "shortTitle": "DP-800",
     "issuer": "Microsoft",
     "date": "2026-07-24",
     "tier": "major-cert",
@@ -105,6 +111,7 @@
   },
   {
     "title": "Microsoft Certified: Information Security Administrator Associate",
+    "shortTitle": "SC-401",
     "issuer": "Microsoft",
     "date": "2026-05-08",
     "tier": "major-cert",
@@ -153,6 +160,7 @@
   }, 
   {
     "title": "Academy Accreditation - Generative AI Fundamentals",
+    "shortTitle": "GenAI",
     "issuer": "Databricks Academy",
     "date": "2026-01-11",
     "tier": "minor-cert",
@@ -233,6 +241,7 @@
   },
   {
     "title": "Professional Machine Learning Engineer Certification",
+    "shortTitle": "PMLE",
     "issuer": "Google Cloud",
     "date": "2025-11-24",
     "tier": "major-cert",
@@ -273,6 +282,7 @@
   },
   {
     "title": "Microsoft Certified: Azure AI Fundamentals",
+    "shortTitle": "AI-900",
     "issuer": "Microsoft",
     "date": "2025-10-29",
     "tier": "minor-cert",
@@ -281,6 +291,7 @@
   },
   {
     "title": "Microsoft Certified: Azure AI Engineer Associate",
+    "shortTitle": "AI-102",
     "issuer": "Microsoft",
     "date": "2025-08-26",
     "tier": "major-cert",
@@ -289,6 +300,7 @@
   },
   {
     "title": "Microsoft Certified: Azure Data Scientist Associate",
+    "shortTitle": "DP-100",
     "issuer": "Microsoft",
     "date": "2025-05-26",
     "tier": "major-cert",
@@ -297,6 +309,7 @@
   },
   {
     "title": "Microsoft Certified: Fabric Data Engineer Associate",
+    "shortTitle": "DP-700",
     "issuer": "Microsoft",
     "date": "2025-06-18",
     "tier": "major-cert",
@@ -305,6 +318,7 @@
   },
   {
     "title": "Microsoft Certified: Fabric Analytics Engineer Associate",
+    "shortTitle": "DP-600",
     "issuer": "Microsoft",
     "date": "2025-09-30",
     "tier": "major-cert",
