@@ -362,6 +362,7 @@
         .view-trophy {
             width: min(100% - 48px, 1024px);
             grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            grid-auto-rows: 1fr;
             gap: 18px;
             margin: 0 auto 64px;
         }
@@ -411,6 +412,10 @@
             object-fit: contain;
         }
 
+        .view-trophy .card.credential-card img[src="https://cc.sj-cdn.net/instructor/4hdejjwplbrm-anthropic/courses/3oa2jr8dqiak3/promo-image.1774633565.png"] {
+            transform: scale(1.15);
+        }
+
         .view-trophy .card.credential-card.tier-major-cert img {
             width: 112px;
             height: 112px;
@@ -423,11 +428,11 @@
             line-height: 1.35;
         }
 
-        .view-trophy .card.credential-card .meta { color: var(--text-muted); }
-        .credential-date { margin-top: 8px; color: var(--text-muted); font-size: 0.8rem; }
+        .view-trophy .card.credential-card .meta { margin-top: auto; color: var(--text-muted); }
+        .credential-date { margin-top: 8px; color: var(--text-muted); font-size: 0.8rem; line-height: 1.5; }
 
         .view-trophy .card.credential-card .tag {
-            margin-top: auto;
+            margin-top: 10px;
             border: 1px solid var(--border);
             background: transparent;
             color: var(--text-muted);
@@ -455,6 +460,7 @@
             .showcase-stage { grid-template-columns: 1fr; gap: 18px; padding: 28px 24px; }
             .showcase-art img { height: 140px; width: 140px; }
             .view-trophy { grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); }
+            .view-trophy .card.credential-card .tag { font-size: 0.6em; white-space: nowrap; }
         }
     </style>
 </head>
@@ -656,11 +662,14 @@
     function updateShowcase() {
         const cert = showcaseCerts[showcaseIndex];
         const date = cert.date
-            ? new Date(cert.date + 'T00:00:00').toLocaleDateString(undefined, { month: 'long', year: 'numeric' })
+            ? new Date(cert.date + 'T00:00:00').toLocaleDateString(undefined, { month: 'short', year: 'numeric' })
             : '';
         document.getElementById('showcase-image').src = cert.image;
         document.getElementById('showcase-credential-title').textContent = cert.title;
-        document.getElementById('showcase-meta').textContent = [cert.issuer, date].filter(Boolean).join(' · ');
+        document.getElementById('showcase-meta').textContent = [
+            cert.issuer,
+            date ? `Earned ${date}` : ''
+        ].filter(Boolean).join(' · ');
         document.getElementById('showcase-link').href = cert.link;
     }
 
@@ -727,14 +736,15 @@
             const credentialDate = cert.date
                 ? new Date(cert.date + 'T00:00:00').toLocaleDateString(undefined, { month: 'short', year: 'numeric' })
                 : '';
+            const certificateDate = credentialDate ? `Earned ${credentialDate}` : '';
 
             return `
                 <a href="${cert.link}" target="_blank" rel="noopener" class="card credential-card tier-${cert.tier}">
                     <img src="${cert.image}" alt="${cert.title}">
                     <h3>${cert.title}</h3>
                     <div class="meta">${cert.issuer}</div>
-                    ${credentialDate ? `<time class="credential-date" datetime="${cert.date}">${credentialDate}</time>` : ''}
-                    <span class="tag ${cert.tier}">${tierLabel}</span>
+                    ${certificateDate ? `<time class="credential-date" datetime="${cert.date}">${certificateDate}</time>` : ''}
+                    ${currentFilter === 'all' ? `<span class="tag ${cert.tier}">${tierLabel}</span>` : ''}
                 </a>
             `;
         }).join('');

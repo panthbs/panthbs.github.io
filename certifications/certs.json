@@ -1,11 +1,21 @@
 [
   {
+    "title": "AI Capabilities and Limitations",
+    "issuer": "Anthropic Education",
+    "date": "2026-12-21",
+    "tier": "course",
+    "image": "https://cc.sj-cdn.net/instructor/4hdejjwplbrm-anthropic/courses/3oa2jr8dqiak3/promo-image.1774633565.png",
+    "link": "https://academy.claude.com/verify/ea2aab0748e5eb84f081cd1fe4acf313"
+  },
+  {
     "title": "Claude Certified Architect - Foundations",
     "shortTitle": "CCAR-F",
     "issuer": "Anthropic",
     "date": "2026-12-18",
     "tier": "major-cert",
     "image": "https://images.credly.com/size/340x340/images/f2040db3-3904-4240-8966-e87b1510bea0/blob",
+    "credentialId": "246c0e79-a184-47f1-9cd1-dec0a76cfc78",
+    "expires": "2027-12-18",
     "link": "https://www.credly.com/badges/246c0e79-a184-47f1-9cd1-dec0a76cfc78"
   },
   {
@@ -33,6 +43,9 @@
     "date": "2026-09-10",
     "tier": "major-cert",
     "image": "https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-expert-badge.svg?branch=main",
+    "credentialId": "53865D94DB5B224A",
+    "certificationNumber": "BE8037-4C946D",
+    "expires": "2027-09-11",
     "link": "https://learn.microsoft.com/api/credentials/share/en-us/panthakan/53865D94DB5B224A?sharingId=330F3C1D8EDC20CC"
   },
   {
@@ -41,7 +54,7 @@
     "date": "2026-08-14",
     "tier": "course",
     "image": "https://cc.sj-cdn.net/instructor/4hdejjwplbrm-anthropic/courses/22npsux5ldfq0/promo-image.1765477665.png",
-    "link": "https://verify.skilljar.com/c/d4ttqwprf2fa"
+    "link": "https://academy.claude.com/verify/73c710da04002930baaf471744b7112e"
   },
   {
     "title": "AI Fluency: Framework & Foundations",
@@ -49,7 +62,7 @@
     "date": "2026-08-13",
     "tier": "course",
     "image": "https://cc.sj-cdn.net/instructor/4hdejjwplbrm-anthropic/courses/17owe4fx9adox/promo-image.1753132690.svg",
-    "link": "https://verify.skilljar.com/c/kthjp4ebmytb"
+    "link": "https://academy.claude.com/verify/4edf794b58709daacf72cf585ba3b464"
   },
   {
     "title": "Github Copilot",
@@ -58,6 +71,9 @@
     "date": "2026-08-10",
     "tier": "minor-cert",
     "image": "https://learn.microsoft.com/media/learn/certification/badges/github-copilot.svg?branch=main",
+    "credentialId": "F009782FA41B416",
+    "certificationNumber": "705DBD-7F4B92",
+    "expires": "2028-08-11",
     "link": "https://learn.microsoft.com/api/credentials/share/en-us/panthakan/F009782FA41B416?sharingId=330F3C1D8EDC20CC"
   },
   {
@@ -75,6 +91,9 @@
     "date": "2026-07-24",
     "tier": "major-cert",
     "image": "https://images.credly.com/images/367cd1eb-d345-4af8-a732-1f4ffe5b2422/converted20251122-32-cxdlu9.png",
+    "credentialId": "9CFA9E80EC6FFF52",
+    "certificationNumber": "0FBCA6-3623A1",
+    "expires": "2027-07-25",
     "link": "https://learn.microsoft.com/api/credentials/share/en-us/panthakan/9CFA9E80EC6FFF52?sharingId=330F3C1D8EDC20CC"
   },
   {
@@ -83,7 +102,7 @@
     "date": "2026-05-10",
     "tier": "course",
     "image": "https://cc.sj-cdn.net/instructor/4hdejjwplbrm-anthropic/courses/ca6k4fml7abo/promo-image.1749602028.svg",
-    "link": "https://verify.skilljar.com/c/3ms2rieksygx"
+    "link": "https://academy.claude.com/verify/99cce42697e38a6018afd6948e90576b"
   },
   {
     "title": "Claude Code in Action",
@@ -91,7 +110,7 @@
     "date": "2026-05-10",
     "tier": "course",
     "image": "https://cc.sj-cdn.net/instructor/4hdejjwplbrm-anthropic/courses/3n2veylcj0hl/promo-image.1750989653.svg",
-    "link": "https://verify.skilljar.com/c/2zq5zw3ik5cv"
+    "link": "https://academy.claude.com/verify/41a8356c7f6a69e3edcdd25132644236"
   },
   {
     "title": "Introduction to Model Context Protocol",
@@ -99,7 +118,7 @@
     "date": "2026-05-10",
     "tier": "course",
     "image": "https://cc.sj-cdn.net/instructor/4hdejjwplbrm-anthropic/courses/47ajyxsragmw/promo-image.1750170896.svg",
-    "link": "https://verify.skilljar.com/c/d3phm8neqxkc"
+    "link": "https://academy.claude.com/verify/27676c69118500dfb03f2f19cf5c0298"
   },
   {
     "title": "Introduction to agent skills",
@@ -107,7 +126,7 @@
     "date": "2026-05-09",
     "tier": "course",
     "image": "https://cc.sj-cdn.net/instructor/4hdejjwplbrm-anthropic/courses/377fuwy2g2o8k/promo-image.1771548391.png",
-    "link": "https://verify.skilljar.com/c/zw7s7a9oti5m"
+    "link": "https://academy.claude.com/verify/d7d77d5834b167d17e0b40d8a00d38bb"
   },
   {
     "title": "Microsoft Certified: Information Security Administrator Associate",
@@ -116,6 +135,9 @@
     "date": "2026-05-08",
     "tier": "major-cert",
     "image": "https://images.credly.com/images/367cd1eb-d345-4af8-a732-1f4ffe5b2422/converted20251122-32-cxdlu9.png",
+    "credentialId": "85E4AFE28E96BF5A",
+    "certificationNumber": "F74978-DCD4E3",
+    "expires": "2028-05-09",
     "link": "https://learn.microsoft.com/api/credentials/share/en-us/panthakan/85E4AFE28E96BF5A?sharingId=330F3C1D8EDC20CC"
   },
   {
@@ -148,6 +170,7 @@
     "date": "2026-02-08",
     "tier": "skill",
     "image": "https://images.credly.com/images/44219d0b-0d0d-4b3e-a921-1388d5b77f65/converted20251122-32-unqmlw.png",
+    "credentialId": "9DD9E1232C91B3C8",
     "link": "https://learn.microsoft.com/api/credentials/share/en-us/panthakan/9DD9E1232C91B3C8?sharingId=330F3C1D8EDC20CC"
   },
   {
@@ -246,6 +269,8 @@
     "date": "2025-11-24",
     "tier": "major-cert",
     "image": "https://images.credly.com/images/05e71e7e-92a1-4821-8530-4176b2e3c4b4/image.png",
+    "credentialId": "c3413eac-d775-40dd-b5c2-8707c33259c1",
+    "expires": "2027-11-24",
     "link": "https://www.credly.com/badges/c3413eac-d775-40dd-b5c2-8707c33259c1"
   },
   {
@@ -287,6 +312,8 @@
     "date": "2025-10-29",
     "tier": "minor-cert",
     "image": "https://images.credly.com/images/71ce14db-a113-4e14-b939-b653679e0496/converted20251122-31-lisor.png",
+    "credentialId": "47509D7BF6A2609D",
+    "certificationNumber": "270A85-B44FED",
     "link": "https://learn.microsoft.com/api/credentials/share/en-us/panthakan/47509D7BF6A2609D?sharingId=330F3C1D8EDC20CC"
   },
   {
@@ -296,6 +323,9 @@
     "date": "2025-08-26",
     "tier": "major-cert",
     "image": "https://images.credly.com/images/e6c627a5-a5ac-42c9-8f5d-c0ef8e06898a/converted20251122-31-30z01d.png",
+    "credentialId": "114C2C3D1519A18",
+    "certificationNumber": "3B5DBQ-B6A8AB",
+    "expires": "2027-08-27",
     "link": "https://learn.microsoft.com/api/credentials/share/en-us/panthakan/114C2C3D1519A18?sharingId=330F3C1D8EDC20CC"
   },
   {
@@ -305,6 +335,9 @@
     "date": "2025-05-26",
     "tier": "major-cert",
     "image": "https://images.credly.com/images/367cd1eb-d345-4af8-a732-1f4ffe5b2422/converted20251122-32-cxdlu9.png",
+    "credentialId": "40235EC959AC1842",
+    "certificationNumber": "A52CA1-B4121E",
+    "expires": "2027-05-27",
     "link": "https://learn.microsoft.com/api/credentials/share/en-us/panthakan/40235EC959AC1842?sharingId=330F3C1D8EDC20CC"
   },
   {
@@ -313,7 +346,10 @@
     "issuer": "Microsoft",
     "date": "2025-06-18",
     "tier": "major-cert",
-    "image": "https://images.credly.com/images/5ddb6603-5223-4d3d-99e9-dfc2aa56da86/converted20251122-31-1d8xww.png",
+    "image": "https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-associate-badge.svg",
+    "credentialId": "5FCD7E0531529F25",
+    "certificationNumber": "4EBC4B-OFD58C",
+    "expires": "2028-06-19",
     "link": "https://learn.microsoft.com/api/credentials/share/en-us/panthakan/5FCD7E0531529F25?sharingId=330F3C1D8EDC20CC"
   },
   {
@@ -323,6 +359,9 @@
     "date": "2025-09-30",
     "tier": "major-cert",
     "image": "https://images.credly.com/images/2fae9919-76af-47b9-ac5d-752217f7438d/converted20251122-31-tw40hv.png",
+    "credentialId": "739049C54B9BEF8F",
+    "certificationNumber": "735187-C7T06A",
+    "expires": "2027-10-01",
     "link": "https://learn.microsoft.com/api/credentials/share/en-us/panthakan/739049C54B9BEF8F?sharingId=330F3C1D8EDC20CC"
   },
   {
@@ -331,6 +370,7 @@
     "date": "2025-09-23",
     "tier": "skill",
     "image": "https://images.credly.com/images/44219d0b-0d0d-4b3e-a921-1388d5b77f65/converted20251122-32-unqmlw.png",
+    "credentialId": "737E31497E4A83F7",
     "link": "https://learn.microsoft.com/api/credentials/share/en-us/panthakan/737E31497E4A83F7?sharingId=330F3C1D8EDC20CC"
   },
   {
@@ -339,6 +379,7 @@
     "date": "2025-06-18",
     "tier": "skill",
     "image": "https://images.credly.com/images/686b41c5-cdad-4807-9e4c-ad55d2eeb321/converted20251122-32-c4bcmk.png",
+    "credentialId": "3EF98B39F9E38CF5",
     "link": "https://learn.microsoft.com/api/credentials/share/en-us/panthakan/3EF98B39F9E38CF5?sharingId=330F3C1D8EDC20CC"
   }
 
